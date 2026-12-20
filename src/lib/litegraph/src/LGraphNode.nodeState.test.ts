@@ -24,7 +24,7 @@ describe('LGraphNode node-data adoption', () => {
   function statesIn(subgraph: Subgraph): NodeState[] {
     return useNodeDataStore().getGraphNodesFor(
       subgraph.rootGraph.id,
-      subgraph.id
+      subgraph.id,
     )
   }
 
@@ -60,7 +60,7 @@ describe('LGraphNode node-data adoption', () => {
   it('orchestrates setProperty callbacks and property-backed widgets', () => {
     const node = new LGraphNode('Node')
     const widget = node.addWidget('text', 'model', '', () => undefined, {
-      property: 'model'
+      property: 'model',
     })
     node.properties.model = 'old'
     node.onPropertyChanged = vi.fn((_name, value) => value !== 'rejected')
@@ -80,7 +80,7 @@ describe('LGraphNode node-data adoption', () => {
     node.onPropertyChanged = vi.fn()
     const serialized = {
       ...node.serialize(),
-      properties: { nested: { value: 1 } }
+      properties: { nested: { value: 1 } },
     }
 
     node.configure(serialized)
@@ -89,7 +89,7 @@ describe('LGraphNode node-data adoption', () => {
     expect(node.properties).toBe(properties)
     expect(statesIn(subgraph)[0]?.properties).toBe(properties)
     expect(node.onPropertyChanged).toHaveBeenCalledWith('nested', {
-      value: 1
+      value: 1,
     })
     expect(roundTrip.properties).toEqual(serialized.properties)
     expect(roundTrip.properties).not.toBe(node.properties)
@@ -103,17 +103,17 @@ describe('LGraphNode node-data adoption', () => {
 
     expect(Object.getPrototypeOf(toRaw(state.inputs[0]))).toBe(Object.prototype)
     expect(Object.getPrototypeOf(toRaw(state.outputs[0]))).toBe(
-      Object.prototype
+      Object.prototype,
     )
     expect(node.inputs[0]).toBe(input)
     expect(node.outputs[0]).toBe(output)
     expect(input).toBeInstanceOf(NodeInputSlot)
     expect(output).toBeInstanceOf(NodeOutputSlot)
     expect(Object.getPrototypeOf(node.serialize().inputs![0])).toBe(
-      Object.prototype
+      Object.prototype,
     )
     expect(Object.getPrototypeOf(node.serialize().outputs![0])).toBe(
-      Object.prototype
+      Object.prototype,
     )
 
     input.label = 'Prompt'
@@ -143,8 +143,8 @@ describe('LGraphNode node-data adoption', () => {
         'outputs',
         'properties',
         'widgets',
-        'boxcolor'
-      ])
+        'boxcolor',
+      ]),
     )
     expect(node.inputs).toBe(inputs)
     expect(node.outputs).toBe(outputs)
@@ -164,7 +164,7 @@ describe('LGraphNode node-data adoption', () => {
     > = {
       inputs: { prompt: 'Translated prompt' },
       outputs: { result: 'Translated result' },
-      widgets: { prompt: 'Translated prompt' }
+      widgets: { prompt: 'Translated prompt' },
     }
     for (const key of ['inputs', 'outputs', 'widgets'] as const) {
       if (!Object.hasOwn(node, key)) continue
@@ -194,7 +194,7 @@ describe('LGraphNode node-data adoption', () => {
     node.configure({
       ...node.serialize(),
       id: 9999,
-      type: 'replacement'
+      type: 'replacement',
     })
 
     expect(node.id).toBe(assignedId)
@@ -216,7 +216,7 @@ describe('LGraphNode node-data adoption', () => {
     expect(node.type).toBe('replacement')
     expect(registeredState.type).toBe('replacement')
     expect(console.warn).toHaveBeenCalledWith(
-      'LiteGraph: changing a node type after construction is deprecated'
+      'LiteGraph: changing a node type after construction is deprecated',
     )
     expect(console.warn).toHaveBeenCalledTimes(2)
   })

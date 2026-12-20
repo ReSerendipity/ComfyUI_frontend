@@ -1,7 +1,7 @@
 import type {
   LGraphNode,
   SubgraphInput,
-  SubgraphOutput
+  SubgraphOutput,
 } from '@comfyorg/graph-model/entityRegistry'
 
 import { MAX_MULTITYPE_SLICES } from '@/constants/slotColors'
@@ -11,14 +11,14 @@ import type {
   CanvasColour,
   DefaultConnectionColors,
   INodeSlot,
-  OptionalProps
+  OptionalProps,
 } from '@comfyorg/graph-model/interfaces'
 import type { PointTuple as Point } from '@comfyorg/shared-frontend-utils/geometry'
 import type {
   INodeInputSlot,
   INodeOutputSlot,
   ISubgraphInput,
-  SlotDescriptor
+  SlotDescriptor,
 } from '@comfyorg/graph-model/slots'
 import { LiteGraph } from '@/lib/litegraph/src/litegraphInstance'
 import { Rectangle } from '@/lib/litegraph/src/infrastructure/Rectangle'
@@ -32,7 +32,7 @@ import { bindSlotDescriptor, createSlotAdapter } from './slotDescriptorState'
 let isNodeInputSlot: (slot: NodeSlot) => boolean
 
 export function provideNodeInputSlotGuard(
-  guard: (slot: NodeSlot) => boolean
+  guard: (slot: NodeSlot) => boolean,
 ): void {
   isNodeInputSlot = guard
 }
@@ -67,7 +67,7 @@ export abstract class NodeSlot extends SlotBase implements INodeSlot {
       boundingRect[0] - nodePos[0],
       boundingRect[1] - nodePos[1],
       diameter,
-      diameter
+      diameter,
     ])
   }
 
@@ -90,7 +90,7 @@ export abstract class NodeSlot extends SlotBase implements INodeSlot {
       | OptionalProps<INodeSlot, 'boundingRect'>
       | OptionalProps<ISubgraphInput, 'link' | 'boundingRect'>,
     node: LGraphNode,
-    descriptor?: SlotDescriptor
+    descriptor?: SlotDescriptor,
   ) {
     const { boundingRect, name, type, ...rest } = slot
     if ('_listenerController' in rest) delete rest._listenerController
@@ -105,7 +105,7 @@ export abstract class NodeSlot extends SlotBase implements INodeSlot {
 
     const view = createSlotAdapter(this)
     Object.defineProperty(this, '_state', {
-      value: bindSlotDescriptor(view, descriptor)
+      value: bindSlotDescriptor(view, descriptor),
     })
     return view
   }
@@ -115,7 +115,7 @@ export abstract class NodeSlot extends SlotBase implements INodeSlot {
    * @param fromSlot The slot that the link is being connected from.
    */
   abstract isValidTarget(
-    fromSlot: INodeInputSlot | INodeOutputSlot | SubgraphInput | SubgraphOutput
+    fromSlot: INodeInputSlot | INodeOutputSlot | SubgraphInput | SubgraphOutput,
   ): boolean
 
   /**
@@ -132,8 +132,8 @@ export abstract class NodeSlot extends SlotBase implements INodeSlot {
       labelPosition = LabelPosition.Right,
       lowQuality = false,
       highlight = false,
-      doStroke = false
-    }: IDrawOptions
+      doStroke = false,
+    }: IDrawOptions,
   ) {
     // Save the current fillStyle and strokeStyle
     const originalFillStyle = ctx.fillStyle
@@ -174,7 +174,7 @@ export abstract class NodeSlot extends SlotBase implements INodeSlot {
             pos[0] - 4 + x * spacing,
             pos[1] - 4 + y * spacing,
             cellSize,
-            cellSize
+            cellSize,
           )
         }
       }
@@ -211,7 +211,7 @@ export abstract class NodeSlot extends SlotBase implements INodeSlot {
               pos[1],
               radius,
               arcLen * idx + ROTATION_OFFSET,
-              Math.PI * 2 + ROTATION_OFFSET
+              Math.PI * 2 + ROTATION_OFFSET,
             )
             ctx.fill()
             ctx.beginPath()
@@ -292,7 +292,7 @@ export abstract class NodeSlot extends SlotBase implements INodeSlot {
       dir: this.dir,
       localized_name: this.localized_name,
       pos: this.pos,
-      boundingRect: [...this.boundingRect] as [number, number, number, number]
+      boundingRect: [...this.boundingRect] as [number, number, number, number],
     }
   }
 

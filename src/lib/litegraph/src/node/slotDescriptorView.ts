@@ -6,7 +6,7 @@ import type {
   INodeOutputSlot,
   InputSlotDescriptor,
   OutputSlotDescriptor,
-  SlotDescriptor
+  SlotDescriptor,
 } from '@comfyorg/graph-model/slots'
 import { NodeInputSlot } from '@/lib/litegraph/src/node/NodeInputSlot'
 import { NodeOutputSlot } from '@/lib/litegraph/src/node/NodeOutputSlot'
@@ -21,7 +21,7 @@ const assignedInputViews = new WeakMap<
 
 export function createInputSlotView(
   node: LGraphNode,
-  inputs: InputSlotDescriptor[]
+  inputs: InputSlotDescriptor[],
 ): INodeInputSlot[] {
   const assignedViews = new WeakMap<INodeInputSlot, INodeInputSlot>()
   const view = createSlotView(node, inputs, NodeInputSlot, assignedViews)
@@ -31,7 +31,7 @@ export function createInputSlotView(
 
 export function createOutputSlotView(
   node: LGraphNode,
-  outputs: OutputSlotDescriptor[]
+  outputs: OutputSlotDescriptor[],
 ): INodeOutputSlot[] {
   return createSlotView(node, outputs, NodeOutputSlot)
 }
@@ -42,9 +42,9 @@ function createSlotView(
   Slot: new (
     slot: SlotDescriptor,
     node: LGraphNode,
-    descriptor?: SlotDescriptor
+    descriptor?: SlotDescriptor,
   ) => NodeSlot,
-  assignedViews?: WeakMap<INodeInputSlot, INodeInputSlot>
+  assignedViews?: WeakMap<INodeInputSlot, INodeInputSlot>,
 ): SlotDescriptor[] {
   function adapter(value: unknown): unknown {
     if (!isSlot(value) || value instanceof Slot) return value
@@ -80,7 +80,7 @@ function createSlotView(
         property,
         'value' in attributes
           ? { ...attributes, value: descriptor(property, attributes.value) }
-          : attributes
+          : attributes,
       )
     },
     preventExtensions() {
@@ -91,13 +91,13 @@ function createSlotView(
       if (descriptor && isArrayIndex(property) && 'value' in descriptor)
         return { ...descriptor, value: adapter(descriptor.value) }
       return descriptor
-    }
+    },
   })
 }
 
 export function resolveInputSlotView(
   inputs: INodeInputSlot[],
-  input: INodeInputSlot
+  input: INodeInputSlot,
 ): INodeInputSlot {
   return assignedInputViews.get(inputs)?.get(input) ?? input
 }

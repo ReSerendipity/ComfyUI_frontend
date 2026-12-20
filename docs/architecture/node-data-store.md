@@ -6,7 +6,7 @@ Status: Implemented. Follow-up to the
 [reroute chain store](reroute-chain-store.md).
 
 Design record for extracting the remaining Node-owned components into a
-dedicated store per [ADR-ECS-0008](../adr/ECS-0008-entity-component-system.md),
+dedicated store per [ADR-ECS-entity-component-system](../adr/ECS-entity-component-system.md),
 eliminating the `VueNodeData` mirror and, ultimately, all of
 `useGraphNodeManager`.
 
@@ -15,7 +15,7 @@ eliminating the `VueNodeData` mirror and, ultimately, all of
 `nodeDataStore` holds a single plain `NodeState` object per node,
 registered by reference with proxy-returning registration (the
 `BaseWidget` pattern, [reroute store Decision 4](reroute-chain-store.md)).
-ADR-ECS-0008's Node component rows (`NodeVisual`, `Execution`, ...) become
+ADR-ECS-entity-component-system's Node component rows (`NodeVisual`, `Execution`, ...) become
 field groupings inside `NodeState`, not separate records or stores.
 
 The store uses the same flat root-scoped identity model as link and reroute
@@ -84,7 +84,7 @@ descriptors.
 Descriptor identity preserves retained adapters through reordering, removal,
 and transfer between arrays. Membership does not reparent an adapter. There is
 no independent slot key yet. See
-[the descriptor ownership decision](../adr/ECS-SLOTS-0057-plain-descriptors-before-independent-slot-identity.md)
+[the descriptor ownership decision](../adr/ECS-SLOTS-plain-descriptors-before-independent-slot-identity.md)
 for the deferred identity decision and reflection constraints.
 
 What this phase does remove is the last `inputs[].link` dependency: the
@@ -274,4 +274,4 @@ Covers node shell state, the `VueNodeData` deletion, and the
 beyond `type`/`apiNode` (`category`, `nodeData`, `description` remain on
 the class/constructor), badges, `WidgetContainer` (already owned by
 `widgetValueStore`), and command-pattern mutators (future work per
-ADR-CRDT-LAYOUT-0003/ADR-ECS-0008).
+ADR-CRDT-LAYOUT-crdt-layout-intent-and-local-measurement/ADR-ECS-entity-component-system).

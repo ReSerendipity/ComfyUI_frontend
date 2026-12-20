@@ -28,7 +28,7 @@ describe('node shell state', () => {
   function statesIn(subgraph: Subgraph): NodeState[] {
     return useNodeDataStore().getGraphNodesFor(
       subgraph.rootGraph.id,
-      subgraph.id
+      subgraph.id,
     )
   }
 
@@ -56,7 +56,7 @@ describe('node shell state', () => {
       name: 'in',
       type: 'INT',
       link: null,
-      boundingRect: new Float64Array(4)
+      boundingRect: new Float64Array(4),
     })
 
     expect(inputs[0]).toBeInstanceOf(NodeInputSlot)
@@ -127,8 +127,8 @@ describe('node registration invariants', () => {
       {
         nodeId: node.id,
         previousRootGraphId: first.id,
-        nextRootGraphId: second.id
-      }
+        nextRootGraphId: second.id,
+      },
     )
     setAssertReporter(null)
   })
@@ -156,7 +156,7 @@ describe('node registration invariants', () => {
 
     expect(reporter).toHaveBeenCalledWith(
       expect.stringContaining('identity drift'),
-      { nodeId: node.id, rootGraphId: graph.id }
+      { nodeId: node.id, rootGraphId: graph.id },
     )
     setAssertReporter(null)
   })

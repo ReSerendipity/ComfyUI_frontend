@@ -21,7 +21,7 @@ const metadataKeys = [
   'alwaysVisible',
   'hasErrors',
   'pos',
-  'slot_index'
+  'slot_index',
 ] as const satisfies readonly (keyof SlotDescriptor)[]
 
 const descriptorKeys: ReadonlySet<PropertyKey> = new Set(metadataKeys)
@@ -36,27 +36,27 @@ export function createSlotAdapter<T extends object>(slot: T): T {
         descriptorKeys.has(key) ? target : view,
         key,
         value,
-        receiver
+        receiver,
       ),
     has: (_target, key) => Reflect.has(view, key),
     ownKeys: () => Reflect.ownKeys(view),
     deleteProperty: (target, key) =>
       descriptorKeys.has(key)
         ? Reflect.set(target, key, undefined)
-        : Reflect.deleteProperty(view, key)
+        : Reflect.deleteProperty(view, key),
   })
 }
 
 export function bindSlotDescriptor(
   slot: SlotDescriptor & { readonly boundingRect: Float64Array },
-  existing?: SlotDescriptor
+  existing?: SlotDescriptor,
 ): SlotDescriptor {
   const descriptor = shallowReactive(
     existing ?? {
       name: slot.name,
       type: slot.type,
-      boundingRect: slot.boundingRect.subarray()
-    }
+      boundingRect: slot.boundingRect.subarray(),
+    },
   )
   if (existing) descriptor.boundingRect = slot.boundingRect.subarray()
   for (const key of metadataKeys) {
@@ -65,7 +65,7 @@ export function bindSlotDescriptor(
       configurable: true,
       enumerable: true,
       get: () => descriptor[key],
-      set: (value: unknown) => Reflect.set(descriptor, key, value)
+      set: (value: unknown) => Reflect.set(descriptor, key, value),
     })
   }
   slotAdapters.set(toRaw(descriptor), slot)

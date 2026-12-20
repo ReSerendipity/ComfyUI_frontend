@@ -30,7 +30,7 @@ views of that state.
 `NodeInputSlot` and `NodeOutputSlot` forwards to those descriptors, while
 `LGraphNode.inputs` and `LGraphNode.outputs` remain compatibility projections.
 Independent slot keys and removal of the compatibility views are still pending.
-See [the descriptor ownership decision](adr/ECS-SLOTS-0057-plain-descriptors-before-independent-slot-identity.md).
+See [the descriptor ownership decision](adr/ECS-SLOTS-plain-descriptors-before-independent-slot-identity.md).
 
 **Owner:** Christian Byrne
 
@@ -41,7 +41,7 @@ representations have been removed: the class-instance arrays and any descriptor
 or Proxy compatibility layer. Once a field moves into a store record, no class
 or projection may become a separate source of truth for it.
 
-**Decision:** [ADR-ECS-SLOTS-0017](adr/ECS-SLOTS-0017-slot-records-as-the-source-of-truth.md)
+**Decision:** [ADR-ECS-SLOTS-slot-records-as-the-source-of-truth](adr/ECS-SLOTS-slot-records-as-the-source-of-truth.md)
 
 ### EX-002: Store collision behavior is not yet documented and tested
 

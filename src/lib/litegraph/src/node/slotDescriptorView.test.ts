@@ -17,8 +17,8 @@ describe('slot identity', () => {
     const sourceSlot = source.inputs[0]
     expect(targetSlot).toBeInstanceOf(NodeInputSlot)
     expect(sourceSlot).toBeInstanceOf(NodeInputSlot)
-    if (!(targetSlot instanceof NodeInputSlot)) throw new Error('Expected slot')
-    if (!(sourceSlot instanceof NodeInputSlot)) throw new Error('Expected slot')
+    assert.instanceOf(targetSlot, NodeInputSlot, 'Expected slot')
+    assert.instanceOf(sourceSlot, NodeInputSlot, 'Expected slot')
     expect(targetSlot).toBe(sourceSlot)
     expect(targetSlot.node).toBe(source)
     expect(sourceSlot.node).toBe(source)
@@ -35,10 +35,8 @@ describe('slot identity', () => {
     const sourceSlot = source.outputs[0]
     expect(targetSlot).toBeInstanceOf(NodeOutputSlot)
     expect(sourceSlot).toBeInstanceOf(NodeOutputSlot)
-    if (!(targetSlot instanceof NodeOutputSlot))
-      throw new Error('Expected slot')
-    if (!(sourceSlot instanceof NodeOutputSlot))
-      throw new Error('Expected slot')
+    assert.instanceOf(targetSlot, NodeOutputSlot, 'Expected slot')
+    assert.instanceOf(sourceSlot, NodeOutputSlot, 'Expected slot')
     expect(targetSlot).toBe(sourceSlot)
     expect(targetSlot.node).toBe(source)
     expect(sourceSlot.node).toBe(source)
@@ -50,14 +48,14 @@ describe('slot identity', () => {
       name: 'input',
       type: 'INT',
       link: null,
-      boundingRect: new Float64Array(4)
+      boundingRect: new Float64Array(4),
     }
 
     node.inputs = [input]
 
     expect(node.inputs[0]).toBeInstanceOf(NodeInputSlot)
     expect(Object.getPrototypeOf(toRaw(node._state.inputs[0]))).toBe(
-      Object.prototype
+      Object.prototype,
     )
     node._state.inputs[0].label = 'Stored input'
     expect(node.inputs[0].label).toBe('Stored input')
@@ -71,14 +69,14 @@ describe('slot identity', () => {
       name: 'output',
       type: 'INT',
       links: [],
-      boundingRect: new Float64Array(4)
+      boundingRect: new Float64Array(4),
     }
 
     node.outputs = [output]
 
     expect(node.outputs[0]).toBeInstanceOf(NodeOutputSlot)
     expect(Object.getPrototypeOf(toRaw(node._state.outputs[0]))).toBe(
-      Object.prototype
+      Object.prototype,
     )
     node._state.outputs[0].label = 'Stored output'
     expect(node.outputs[0].label).toBe('Stored output')
@@ -132,7 +130,7 @@ describe('slot identity', () => {
       expect(Object.getPrototypeOf(toRaw(record))).toBe(Object.prototype)
       expect(record).not.toHaveProperty('node')
       expect(record).not.toHaveProperty('_node')
-    }
+    },
   )
 
   it('keeps a transferred slot usable after its original graph is cleared', () => {
@@ -172,12 +170,12 @@ describe('slot identity', () => {
     expect(inputs.map((input) => input.label)).toEqual([
       undefined,
       undefined,
-      'Removed'
+      'Removed',
     ])
     expect(node._state.inputs.map((input) => input.name)).toEqual([
       'first',
       'last',
-      'second'
+      'second',
     ])
   })
 
@@ -188,7 +186,7 @@ describe('slot identity', () => {
     expect(Object.getOwnPropertyDescriptor(node.inputs, '0')?.value).toBe(input)
     expect({ ...node.inputs[0] }).toMatchObject({ name: 'input', type: 'INT' })
     expect(
-      Reflect.defineProperty(node.inputs, '0', { configurable: false })
+      Reflect.defineProperty(node.inputs, '0', { configurable: false }),
     ).toBe(false)
     expect(Reflect.preventExtensions(node.inputs)).toBe(false)
     expect(node.inputs[0]).toBe(input)
@@ -201,7 +199,7 @@ describe('slot identity', () => {
 
     Object.defineProperty(node.inputs, '0', {
       configurable: true,
-      get: () => retained
+      get: () => retained,
     })
 
     expect(node.inputs[0]).toBe(retained)
