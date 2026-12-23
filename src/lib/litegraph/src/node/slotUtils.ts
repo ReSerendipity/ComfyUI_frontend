@@ -1,19 +1,19 @@
 import type { LGraphNode } from '@comfyorg/graph-model/entityRegistry'
-import { toRaw } from 'vue'
-
-import type { LinkId } from '@comfyorg/graph-model/linkId'
 import type { SharedIntersection } from '@comfyorg/graph-model/interfaces'
+import type { LinkId } from '@comfyorg/graph-model/linkId'
+import type {
+  ISerialisableNodeInput,
+  ISerialisableNodeOutput,
+} from '@comfyorg/graph-model/serialisation'
 import type {
   IWidgetInputSlot,
   INodeInputSlot,
   INodeOutputSlot,
 } from '@comfyorg/graph-model/slots'
+import { toRaw } from 'vue'
+
 import { slotAdapters } from '@/lib/litegraph/src/node/slotDescriptorState'
 import { inputLinkId, outputLinkIds } from '@/lib/litegraph/src/node/slotLinks'
-import type {
-  ISerialisableNodeInput,
-  ISerialisableNodeOutput,
-} from '@comfyorg/graph-model/serialisation'
 
 type CommonIoSlotProps = SharedIntersection<
   ISerialisableNodeInput,

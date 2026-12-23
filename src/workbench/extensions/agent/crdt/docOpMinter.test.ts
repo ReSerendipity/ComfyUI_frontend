@@ -1,4 +1,5 @@
 import { readFileSync } from 'node:fs'
+
 import {
   applyOps,
   mint,
@@ -9,6 +10,17 @@ import {
   WIDGET_FORM_KEY,
 } from '@comfyorg/comfy-multi-player'
 import type { WidgetCatalog, WorkflowJSON } from '@comfyorg/comfy-multi-player'
+import { toRootGraphId } from '@comfyorg/graph-model/graphScopeId'
+import type { RootGraphId } from '@comfyorg/graph-model/graphScopeId'
+import { toNodeId } from '@comfyorg/graph-model/nodeId'
+import type { NodeId } from '@comfyorg/graph-model/nodeId'
+import type { ISerialisedNode } from '@comfyorg/graph-model/serialisation'
+import { widgetId } from '@comfyorg/graph-model/widgetId'
+import type { ComfyWorkflowJSON } from '@comfyorg/graph-model/workflowSchema'
+import { validateComfyWorkflow } from '@comfyorg/graph-model/workflowSchema'
+import type { ComfyNodeDef as ComfyNodeDefV1 } from '@comfyorg/object-info-parser'
+import { transformInputSpecV1ToV2 } from '@comfyorg/object-info-parser/migration'
+import { reportError } from '@comfyorg/telemetry/reportError'
 import { fromPartial } from '@total-typescript/shoehorn'
 import { afterEach, assert, beforeEach, describe, expect, it, vi } from 'vitest'
 import { z } from 'zod'
@@ -25,29 +37,20 @@ import {
   LGraphNode,
   LiteGraph,
 } from '@/lib/litegraph/src/litegraph'
-import type { ISerialisedNode } from '@comfyorg/graph-model/serialisation'
 import {
   createTestSubgraph,
   createTestSubgraphNode,
 } from '@/lib/litegraph/src/subgraph/__fixtures__/subgraphHelpers'
-import { reportError } from '@comfyorg/telemetry/reportError'
-import type { ComfyWorkflowJSON } from '@comfyorg/graph-model/workflowSchema'
-import { validateComfyWorkflow } from '@comfyorg/graph-model/workflowSchema'
 import type { ComfyWorkflow } from '@/platform/workflow/management/stores/comfyWorkflow'
-import { emitGraphRestored } from '@/scripts/graphRestore'
-import { transformInputSpecV1ToV2 } from '@comfyorg/object-info-parser/migration'
-import type { ComfyNodeDef as ComfyNodeDefV1 } from '@comfyorg/object-info-parser'
-import { useNodeDefStore } from '@/stores/nodeDefStore'
 import { useWorkflowStore } from '@/platform/workflow/management/stores/workflowStore'
+import { emitGraphRestored } from '@/scripts/graphRestore'
 import { useLitegraphService } from '@/services/litegraphService'
+import { useNodeDefStore } from '@/stores/nodeDefStore'
 import { useWidgetValueStore } from '@/stores/widgetValueStore'
-import { toRootGraphId } from '@comfyorg/graph-model/graphScopeId'
-import type { RootGraphId } from '@comfyorg/graph-model/graphScopeId'
-import { toNodeId } from '@comfyorg/graph-model/nodeId'
-import type { NodeId } from '@comfyorg/graph-model/nodeId'
-import { widgetId } from '@comfyorg/graph-model/widgetId'
 import { createUuidv4 } from '@/utils/uuid'
 
+import { followedDoc } from './__fixtures__/followedDoc'
+import { readDocPromotedWidgets } from './agentSubgraphDefinitions'
 import {
   PROMOTED_WRITE_CATCH_UP_DEADLINE_MS,
   PROMOTED_WRITE_RETRY_MS,
@@ -60,8 +63,6 @@ import type {
   DocOpMinterDeps,
 } from './docOpMinter'
 import type { GraphOperation } from './graphOperations'
-import { readDocPromotedWidgets } from './agentSubgraphDefinitions'
-import { followedDoc } from './__fixtures__/followedDoc'
 import {
   LiveGraphApplier,
   readDocSlotNames,
@@ -397,6 +398,8 @@ describe('attachDocOpMinter', () => {
   let liveBoundGraph: LGraph | null
   let heldByUnboundTab: boolean
   let endedLinkIntents: DeferredLinkInput[]
+  let boundWorkflowIdValue: string | null
+  let droppedWorkflowEdits: string[]
   let boundDoc: ReturnType<NonNullable<DocOpMinterDeps['boundDoc']>>
 
   function registeredDynamicComboScenario() {
@@ -435,6 +438,8 @@ describe('attachDocOpMinter', () => {
     liveBoundGraph = null
     heldByUnboundTab = false
     endedLinkIntents = []
+    boundWorkflowIdValue = 'workflow-bound'
+    droppedWorkflowEdits = []
     boundDoc = null
     minter = attachDocOpMinter({
       isEnabled: () => enabled,
@@ -476,6 +481,9 @@ describe('attachDocOpMinter', () => {
       onWidgetWriteRefused: (nodeId, widgetName) =>
         refusals.push([nodeId, widgetName]),
       onDeferredLinkIntentEnded: (input) => endedLinkIntents.push(input),
+      boundWorkflowId: () => boundWorkflowIdValue,
+      onWorkflowEditsDropped: (workflowId) =>
+        droppedWorkflowEdits.push(workflowId),
     })
   })
 
@@ -2051,6 +2059,102 @@ describe('attachDocOpMinter', () => {
           errorType: 'agent_crdt_link_slot_workflow_changed',
         }),
       )
+    })
+
+    describe('when a deferred link edit on a grown input is dropped', () => {
+      async function deferDisconnect() {
+        const { source, resize, doc, catalog, match } =
+          registeredDynamicComboScenario()
+        expect(
+          applyMinted(
+            doc,
+            [
+              {
+                op: 'set_widget',
+                node_id: resize.id,
+                widget: 'resize_type',
+                value: 'match size',
+              },
+            ],
+            catalog,
+          ),
+        ).toEqual(['applied'])
+        docInputNames = (nodeId) =>
+          readDocSlotNames(doc, String(nodeId), 'inputs')
+        docWidgetValue = (nodeId, widgetName) =>
+          readDocWidgetValue(doc, String(nodeId), widgetName)
+
+        source.connect(0, resize, match)
+        await afterFlush()
+        const grow = [...minted]
+        expect(grow).toHaveLength(1)
+        minted.length = 0
+
+        resize.disconnectInput(match)
+        await afterFlush()
+        expect(minted).toEqual([])
+        return { doc, grow, catalog }
+      }
+
+      async function dropDeferredDisconnect(rebind: () => void): Promise<void> {
+        const { doc, grow, catalog } = await deferDisconnect()
+        rebind()
+        expect(applyMinted(doc, grow, catalog)).toEqual(['applied'])
+        await vi.advanceTimersByTimeAsync(PROMOTED_WRITE_RETRY_MS)
+        await afterFlush()
+        expect(minted).toEqual([])
+      }
+
+      it('marks the same workflow unsynced when a reload re-keys its root graph', async () => {
+        await dropDeferredDisconnect(() => {
+          rootGraphId = toRootGraphId(new LGraph().id)
+        })
+
+        expect(droppedWorkflowEdits).toEqual(['workflow-bound'])
+        expect(reportError).toHaveBeenCalledWith(
+          expect.any(Error),
+          expect.objectContaining({
+            errorType: 'agent_crdt_link_slot_workflow_changed',
+            tags: expect.objectContaining({ same_workflow: 'true' }),
+          }),
+        )
+      })
+
+      it('leaves the workflow it left to its document when another workflow binds', async () => {
+        await dropDeferredDisconnect(() => {
+          rootGraphId = toRootGraphId(new LGraph().id)
+          boundWorkflowIdValue = 'workflow-other'
+        })
+
+        expect(droppedWorkflowEdits).toEqual([])
+        expect(reportError).toHaveBeenCalledWith(
+          expect.any(Error),
+          expect.objectContaining({
+            errorType: 'agent_crdt_link_slot_workflow_changed',
+            tags: expect.objectContaining({ same_workflow: 'false' }),
+          }),
+        )
+      })
+
+      it('marks the workflow unsynced when the grow never reaches the document', async () => {
+        await deferDisconnect()
+        await vi.advanceTimersByTimeAsync(
+          PROMOTED_WRITE_CATCH_UP_DEADLINE_MS + PROMOTED_WRITE_RETRY_MS,
+        )
+        await afterFlush()
+
+        expect(droppedWorkflowEdits).toEqual(['workflow-bound'])
+      })
+
+      it('leaves the workflow to its document when the binding goes away first', async () => {
+        await deferDisconnect()
+        bound = false
+        unbound = true
+        await vi.advanceTimersByTimeAsync(PROMOTED_WRITE_RETRY_MS)
+        await afterFlush()
+
+        expect(droppedWorkflowEdits).toEqual([])
+      })
     })
 
     it('cancels an unsent dynamic-combo grow when disconnected in the same tick', async () => {

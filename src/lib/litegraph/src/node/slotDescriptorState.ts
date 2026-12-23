@@ -1,6 +1,5 @@
-import { shallowReactive, toRaw } from 'vue'
-
 import type { SlotDescriptor } from '@comfyorg/graph-model/slots'
+import { shallowReactive, toRaw } from 'vue'
 
 export const slotAdapters = new WeakMap<SlotDescriptor, SlotDescriptor>()
 

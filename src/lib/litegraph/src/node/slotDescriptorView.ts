@@ -1,6 +1,4 @@
 import type { LGraphNode } from '@comfyorg/graph-model/entityRegistry'
-import { toRaw } from 'vue'
-
 import type {
   INodeInputSlot,
   INodeOutputSlot,
@@ -8,6 +6,8 @@ import type {
   OutputSlotDescriptor,
   SlotDescriptor,
 } from '@comfyorg/graph-model/slots'
+import { toRaw } from 'vue'
+
 import { NodeInputSlot } from '@/lib/litegraph/src/node/NodeInputSlot'
 import { NodeOutputSlot } from '@/lib/litegraph/src/node/NodeOutputSlot'
 

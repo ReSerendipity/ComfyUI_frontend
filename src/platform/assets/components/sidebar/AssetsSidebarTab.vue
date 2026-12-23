@@ -147,12 +147,27 @@
 </template>
 
 <script setup lang="ts">
+import type { AugmentedResultItem } from '@comfyorg/api-client/results/resultItem'
+import type { MediaAssetSortOption } from '@comfyorg/assets-core/media'
+import type { AssetItem } from '@comfyorg/assets-core/schema'
+import NoResultsPlaceholder from '@comfyorg/design-system/common/NoResultsPlaceholder'
+import type { MenuItem } from '@comfyorg/design-system/lib/menu/types'
+import { usePointMenu } from '@comfyorg/design-system/lib/menu/usePointMenu'
+import Menu from '@comfyorg/design-system/menu/Menu'
+import Message from '@comfyorg/design-system/message/Message'
+import Skeleton from '@comfyorg/design-system/skeleton/Skeleton'
+import Tab from '@comfyorg/design-system/tab/Tab'
+import TabList from '@comfyorg/design-system/tab/TabList'
+import { isHdrImageFilename } from '@comfyorg/shared-frontend-utils/formatUtil'
 import { reportError } from '@comfyorg/telemetry/reportError'
-import { unrefElement, useAsyncState, useElementVisibility } from '@vueuse/core'
-import { useToast } from '@/components/ui/toast/toastStore'
+import {
+  unrefElement,
+  useAsyncState,
+  useDebounceFn,
+  useElementVisibility,
+} from '@vueuse/core'
 import {
   computed,
-  defineAsyncComponent,
   onMounted,
   onUnmounted,
   ref,
@@ -163,22 +178,16 @@ import {
 } from 'vue'
 import { useI18n } from 'vue-i18n'
 
-import NoResultsPlaceholder from '@comfyorg/design-system/common/NoResultsPlaceholder'
-import { LOAD3D_VIEWER_DIALOG_PROPS } from '@/extensions/core/load3d/components/load3dViewerDialog'
-import AssetsSidebarFolderHeader from '@/platform/assets/components/sidebar/AssetsSidebarFolderHeader.vue'
-import AssetsSidebarGridView from '@/platform/assets/components/sidebar/AssetsSidebarGridView.vue'
-import AssetsSidebarListView from '@/platform/assets/components/sidebar/AssetsSidebarListView.vue'
-import SidebarTabTemplate from '@/components/sidebar/tabs/SidebarTabTemplate.vue'
-import Skeleton from '@comfyorg/design-system/skeleton/Skeleton'
 import MediaLightbox from '@/components/sidebar/tabs/queue/MediaLightbox.vue'
-import Tab from '@comfyorg/design-system/tab/Tab'
-import TabList from '@comfyorg/design-system/tab/TabList'
-import Menu from '@comfyorg/design-system/menu/Menu'
-import Message from '@comfyorg/design-system/message/Message'
-import { usePointMenu } from '@comfyorg/design-system/lib/menu/usePointMenu'
-import type { MenuItem } from '@comfyorg/design-system/lib/menu/types'
+import SidebarTabTemplate from '@/components/sidebar/tabs/SidebarTabTemplate.vue'
+import { useToast } from '@/components/ui/toast/toastStore'
 import { useDismissableOverlay } from '@/composables/useDismissableOverlay'
 import { useFeatureFlags } from '@/composables/useFeatureFlags'
+import {
+  getAssetType,
+  isGeneratedTempOutput,
+} from '@/platform/assets/adapters/outputAssetMappers'
+import { resolveOutputAssetItems } from '@/platform/assets/adapters/outputAssetResolver'
 import AssetDetailsModal from '@/platform/assets/components/details/AssetDetailsModal.vue'
 import MediaAssetFilterBar from '@/platform/assets/components/MediaAssetFilterBar.vue'
 import MediaAssetSelectionBar from '@/platform/assets/components/MediaAssetSelectionBar.vue'
@@ -190,55 +199,40 @@ import type {
   MediaAssetGridMode,
   MediaAssetViewMode,
 } from '@/platform/assets/components/mediaAssetViewOptions'
-import {
-  getAssetType,
-  isGeneratedTempOutput,
-} from '@/platform/assets/adapters/outputAssetMappers'
+import AssetsSidebarFolderHeader from '@/platform/assets/components/sidebar/AssetsSidebarFolderHeader.vue'
+import AssetsSidebarGridView from '@/platform/assets/components/sidebar/AssetsSidebarGridView.vue'
+import AssetsSidebarListView from '@/platform/assets/components/sidebar/AssetsSidebarListView.vue'
 import { useAssetDetails } from '@/platform/assets/composables/useAssetDetails'
 import { useAssetGridSelection } from '@/platform/assets/composables/useAssetGridSelection'
 import { useAssetSelection } from '@/platform/assets/composables/useAssetSelection'
 import { useMediaAssetActions } from '@/platform/assets/composables/useMediaAssetActions'
 import { useMediaAssetFiltering } from '@/platform/assets/composables/useMediaAssetFiltering'
-import { useServerSortedAssets } from '@/platform/assets/composables/useServerSortedAssets'
 import { useOutputStacks } from '@/platform/assets/composables/useOutputStacks'
+import { useProjectOutputsRefresh } from '@/platform/assets/composables/useProjectOutputsRefresh'
+import { useServerSortedAssets } from '@/platform/assets/composables/useServerSortedAssets'
+import { detectNodeTypeFromFilename } from '@/platform/assets/integration/loaderNodeUtil'
+import { openDedicatedViewer } from '@/platform/assets/integration/openDedicatedViewer'
+import { useAssetsStore } from '@/platform/assets/stores/assetsStore'
 import type { OutputAssetMetadata } from '@/platform/assets/types/outputAssetMetadata'
 import { getOutputAssetMetadata } from '@/platform/assets/types/outputAssetMetadata'
-import type { MediaAssetSortOption } from '@comfyorg/assets-core/media'
-import type { AssetItem } from '@comfyorg/assets-core/schema'
-import { getAssetDisplayName } from '@comfyorg/assets-core/metadata'
-import {
-  getAssetContentId,
-  getAssetViewUrl,
-} from '@/platform/assets/utils/assetUrlUtil'
+import { getAssetContentId } from '@/platform/assets/utils/assetUrlUtil'
 import {
   assetToResultItem,
   isHostedInDetailsModal,
 } from '@/platform/assets/utils/assetViewer'
-import { resolveOutputAssetItems } from '@/platform/assets/adapters/outputAssetResolver'
 import { isCloud } from '@/platform/distribution/types'
 import { useSafeLocalStorage } from '@/platform/storage/useSafeStorage'
 import { supportsWorkflowMetadata } from '@/platform/workflow/utils/workflowExtractionUtil'
-import { openHdrViewer } from '@/services/hdrViewerService'
-import { useProjectOutputsRefresh } from '@/platform/assets/composables/useProjectOutputsRefresh'
-import { useAssetsStore } from '@/platform/assets/stores/assetsStore'
 import { useProjectsStore } from '@/platform/workspace/projects/projectsStore'
-import { useProjectPermissions } from '@/platform/workspace/projects/useProjectPermissions'
 import { useProjectDialogs } from '@/platform/workspace/projects/useProjectDialogs'
+import { useProjectPermissions } from '@/platform/workspace/projects/useProjectPermissions'
 import { api } from '@/scripts/api'
-import { useDialogStore } from '@/stores/dialogStore'
-import { isAbortError } from '@/utils/typeGuardUtil'
 import {
   getMediaTypeFromFilename,
   isPreviewableMediaType,
 } from '@/utils/formatUtil'
-import { isHdrImageFilename } from '@comfyorg/shared-frontend-utils/formatUtil'
-import { detectNodeTypeFromFilename } from '@/platform/assets/integration/loaderNodeUtil'
-import type { AugmentedResultItem } from '@comfyorg/api-client/results/resultItem'
 import { WrappedList } from '@/utils/pagedList'
-
-const Load3dViewerContent = defineAsyncComponent(
-  () => import('@/extensions/core/load3d/components/Load3dViewerContent.vue'),
-)
+import { isAbortError } from '@/utils/typeGuardUtil'
 
 const { t } = useI18n()
 const { flags } = useFeatureFlags()
@@ -387,7 +381,16 @@ const sortBy = ref<MediaAssetSortOption>('newest')
 const isServerSorted = computed(
   () => flags.assetsEnabled && flags.assetManagementEnabled,
 )
-const sortedAssets = useServerSortedAssets(activeTab, sortBy, isServerSorted)
+const serverSearch = ref('')
+const appliedServerSearch = computed(() =>
+  isServerSorted.value ? serverSearch.value : '',
+)
+const sortedAssets = useServerSortedAssets(
+  activeTab,
+  sortBy,
+  serverSearch,
+  isServerSorted,
+)
 const currentAssets = computed(
   () =>
     sortedAssets.value ??
@@ -463,8 +466,31 @@ const baseAssets = computed(() => {
 const { searchQuery, dateFilter, mediaTypeFilters, filteredAssets } =
   useMediaAssetFiltering(baseAssets, {
     sortBy,
-    isSorted: () => isServerSorted.value && !isInFolderView.value,
+    isServerQueried: () => isServerSorted.value && !isInFolderView.value,
   })
+
+const SERVER_SEARCH_DEBOUNCE_MS = 300
+const setServerSearch = useDebounceFn(
+  (search: string) => {
+    if (!isInFolderView.value) serverSearch.value = search
+  },
+  () => (searchQuery.value.trim() ? SERVER_SEARCH_DEBOUNCE_MS : 0),
+)
+
+watch(
+  activeTab,
+  () => {
+    searchQuery.value = ''
+  },
+  { flush: 'sync' },
+)
+watch(
+  () => (isInFolderView.value ? undefined : searchQuery.value.trim()),
+  (search) => {
+    if (search !== undefined) void setServerSearch(search)
+  },
+  { flush: 'sync' },
+)
 
 const {
   assetItems: listViewAssetItems,
@@ -473,6 +499,7 @@ const {
   toggleStack: toggleListViewStack,
 } = useOutputStacks({
   assets: filteredAssets,
+  search: appliedServerSearch,
 })
 const shownListViewAssets = computed(() =>
   isInFolderView.value
@@ -557,7 +584,10 @@ const galleryItems = computed<AugmentedResultItem[]>(() =>
 )
 
 function opensInDetailsModal(asset: AssetItem): boolean {
-  return flags.assetManagementEnabled && isHostedInDetailsModal(asset)
+  return (
+    (flags.assetManagementEnabled || flags.lineagePanelEnabled) &&
+    isHostedInDetailsModal(asset)
+  )
 }
 
 const detailsAssets = computed(() =>
@@ -592,13 +622,16 @@ watch(
   activeTab,
   () => {
     clearSelection()
-    // Clear search when switching tabs
-    searchQuery.value = ''
     // Reset pagination state when tab changes
     if (!sortedAssets.value) void refreshAssets()
   },
   { immediate: true },
 )
+
+watch(appliedServerSearch, () => {
+  clearSelection()
+  hideContextMenu()
+})
 
 function handleAssetSelect(asset: AssetItem, assets?: AssetItem[]) {
   const assetList = assets ?? visibleAssets.value
@@ -815,24 +848,6 @@ const handleBulkOpenWorkflow = async (assets: AssetItem[]) => {
 const handleBulkExportWorkflow = async (assets: AssetItem[]) => {
   await exportMultipleWorkflows(assets)
   clearSelection()
-}
-
-function openDedicatedViewer(asset: AssetItem): boolean {
-  if (isHdrImageFilename(asset.name)) {
-    openHdrViewer(getAssetViewUrl(asset))
-    return true
-  }
-  if (getMediaTypeFromFilename(asset.name) !== '3D') return false
-  useDialogStore().showDialog({
-    key: 'asset-3d-viewer',
-    title: getAssetDisplayName(asset),
-    component: Load3dViewerContent,
-    props: {
-      modelUrl: getAssetViewUrl(asset),
-    },
-    dialogComponentProps: LOAD3D_VIEWER_DIALOG_PROPS,
-  })
-  return true
 }
 
 async function ensureProjectAssetAvailable(asset: AssetItem): Promise<boolean> {
