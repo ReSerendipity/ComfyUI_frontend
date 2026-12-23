@@ -2060,7 +2060,7 @@
       },
       "model": {
         "name": "模型",
-        "tooltip": "Seedance 2.6：最新模型，可生成最长 30 秒的 720p 至 4k 视频；Seedance 2.5：可生成最长 30 秒的 480p 至 4k 视频；Seedance 2.5 Draft：快速生成 480p 预览，其 draft_task_id 可在 Seedance 2.5 Draft 转最终视频节点中渲染为 1080p 或 4k 最终视频；Seedance 2.5 Flash：可生成最长 30 秒的 480p 和 720p 视频；Seedance 2.0：提供最高质量和 4k；Fast：针对速度优化；Mini：生成速度最快、成本最低。"
+        "tooltip": "Seedance 2.6：最新模型，支持最长 30 秒的 720p 至 4k 视频；Seedance 2.6 Flash：更低成本的最长 30 秒 720p 和 1080p 视频；Seedance 2.5：支持最长 30 秒的 480p 至 4k 视频；Seedance 2.5 Draft：快速生成 480p 预览，其 draft_task_id 可在 Seedance 2.5 草稿转最终视频节点中渲染为 1080p 或 4k 最终视频；Seedance 2.5 Flash：支持最长 30 秒的 480p 和 720p 视频；Seedance 2.0：最高质量和 4k；Fast：速度优化；Mini：最快、成本最低的生成。"
       },
       "model_duration": {
         "name": "时长"
@@ -2105,7 +2105,7 @@
       },
       "model": {
         "name": "模型",
-        "tooltip": "Seedance 2.6：最新模型，可生成最长 30 秒的 720p 至 4k 视频；Seedance 2.5：可生成最长 30 秒的 480p 至 4k 视频；Seedance 2.5 Draft：快速生成 480p 预览，其 draft_task_id 可在 Seedance 2.5 Draft 转最终视频节点中渲染为 1080p 或 4k 最终视频；Seedance 2.5 Flash：可生成最长 30 秒的 480p 和 720p 视频；Seedance 2.0：提供最高质量和 4k；Fast：针对速度优化；Mini：生成速度最快、成本最低。"
+        "tooltip": "Seedance 2.6：最新模型，支持最长 30 秒的 720p 至 4k 视频；Seedance 2.6 Flash：更低成本的最长 30 秒 720p 和 1080p 视频；Seedance 2.5：支持最长 30 秒的 480p 至 4k 视频；Seedance 2.5 Draft：快速生成 480p 预览，其 draft_task_id 可在 Seedance 2.5 草稿转最终视频节点中渲染为 1080p 或 4k 最终视频；Seedance 2.5 Flash：支持最长 30 秒的 480p 和 720p 视频；Seedance 2.0：最高质量和 4k；Fast：速度优化；Mini：最快、成本最低的生成。"
       },
       "model_auto_downscale": {
         "name": "自动降采样"
@@ -2158,7 +2158,7 @@
       },
       "model": {
         "name": "模型",
-        "tooltip": "Seedance 2.6：最新模型，可生成最长 30 秒的 720p 至 4k 视频；Seedance 2.5：可生成最长 30 秒的 480p 至 4k 视频；Seedance 2.5 Draft：快速生成 480p 预览，其 draft_task_id 可在 Seedance 2.5 Draft 转最终视频节点中渲染为 1080p 或 4k 最终视频；Seedance 2.5 Flash：可生成最长 30 秒的 480p 和 720p 视频；Seedance 2.0：提供最高质量和 4k；Fast：针对速度优化；Mini：生成速度最快、成本最低。"
+        "tooltip": "Seedance 2.6：最新模型，支持最长 30 秒的 720p 至 4k 视频；Seedance 2.6 Flash：更低成本的最长 30 秒 720p 和 1080p 视频；Seedance 2.5：支持最长 30 秒的 480p 至 4k 视频；Seedance 2.5 Draft：快速生成 480p 预览，其 draft_task_id 可在 Seedance 2.5 草稿转最终视频节点中渲染为 1080p 或 4k 最终视频；Seedance 2.5 Flash：支持最长 30 秒的 480p 和 720p 视频；Seedance 2.0：最高质量和 4k；Fast：速度优化；Mini：最快、成本最低的生成。"
       },
       "model_auto_downscale": {
         "name": "自动降采样"
@@ -2215,7 +2215,7 @@
       },
       "model": {
         "name": "模型",
-        "tooltip": "Seedance 2.6：最新模型，可生成最长 30 秒的 720p 至 4k 视频；Seedance 2.5：可生成最长 30 秒的 480p 至 4k 视频；Seedance 2.5 Draft：快速生成 480p 预览，其 draft_task_id 可在 Seedance 2.5 Draft 转最终视频节点中渲染为 1080p 或 4k 最终视频；Seedance 2.5 Flash：可生成最长 30 秒的 480p 和 720p 视频；Seedance 2.0：提供最高质量和 4k；Fast：针对速度优化；Mini：生成速度最快、成本最低。"
+        "tooltip": "Seedance 2.6：最新模型，支持最长 30 秒的 720p 至 4k 视频；Seedance 2.6 Flash：更低成本的最长 30 秒 720p 和 1080p 视频；Seedance 2.5：支持最长 30 秒的 480p 至 4k 视频；Seedance 2.5 Draft：快速生成 480p 预览，其 draft_task_id 可在 Seedance 2.5 草稿转最终视频节点中渲染为 1080p 或 4k 最终视频；Seedance 2.5 Flash：支持最长 30 秒的 480p 和 720p 视频；Seedance 2.0：最高质量和 4k；Fast：速度优化；Mini：最快、成本最低的生成。"
       },
       "model_duration": {
         "name": "时长"
@@ -8089,6 +8089,37 @@
       }
     }
   },
+  "ForecastCache": {
+    "description": "当自上次计算步骤以来的预测变化保持低于阈值时，跳过模型调用，并根据上次计算的调用结果进行预测。",
+    "display_name": "预测缓存",
+    "inputs": {
+      "end_percent": {
+        "name": "end_percent",
+        "tooltip": "从此位置开始的步骤始终会被计算；预测最后几个步骤会损失精细细节。"
+      },
+      "max_skip": {
+        "name": "max_skip",
+        "tooltip": "连续进行预测的最大步骤数。外推超过两个步骤会使视频中的运动部分变得模糊；静态图像可容忍更多步骤。"
+      },
+      "model": {
+        "name": "模型",
+        "tooltip": "要添加预测缓存的模型。"
+      },
+      "reuse_threshold": {
+        "name": "reuse_threshold",
+        "tooltip": "再次计算一个步骤前所允许累积的预测变化量；值越高速度越快，但保真度越低。"
+      },
+      "start_percent": {
+        "name": "start_percent",
+        "tooltip": "此位置之前的步骤始终会被计算。预测还需要三个已计算的步骤作为基础。"
+      }
+    },
+    "outputs": {
+      "0": {
+        "tooltip": "带有预测缓存的模型。"
+      }
+    }
+  },
   "FrameInterpolate": {
     "display_name": "帧插值",
     "inputs": {
@@ -11466,6 +11497,42 @@
     "outputs": {
       "0": {
         "tooltip": null
+      }
+    }
+  },
+  "IdeogramLayerizeApi": {
+    "description": "使用 Ideogram Layerize 将平面图像拆分为背景和单独的透明图层。",
+    "display_name": "Ideogram 分层",
+    "inputs": {
+      "control_after_generate": {
+        "name": "生成后控制"
+      },
+      "model": {
+        "name": "模型",
+        "tooltip": "要使用的模型。"
+      },
+      "model_prompt": {
+        "name": "提示词"
+      },
+      "model_resolution": {
+        "name": "分辨率"
+      },
+      "model_seed": {
+        "name": "种子"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "背景",
+        "tooltip": "移除了所有已分离对象的图像。"
+      },
+      "1": {
+        "name": "图层",
+        "tooltip": "从下到上的透明图层，每层均裁剪为自身尺寸。"
+      },
+      "2": {
+        "name": "layer_stack",
+        "tooltip": "位于原始位置的背景和所有图层，用于“创建分层图像”。"
       }
     }
   },
@@ -31098,7 +31165,7 @@
       },
       "mtp": {
         "name": "mtp",
-        "tooltip": "推测解码。可用时，auto 使用自适应原生 MTP。dflash8 和 dflash16 固定捆绑的 DFlash 验证宽度；dflash auto 会在两者之间自适应。off 使用普通生成。对于相同种子，采样输出与普通生成不同。"
+        "tooltip": "推测解码。auto 优先使用自适应原生 MTP；否则在可用时使用自适应随附 DFlash。dflash8 和 dflash16 固定随附 DFlash 的验证宽度；dflash auto 会在两者之间自适应调整。off 使用普通生成。对于相同种子，采样输出与普通生成不同。"
       },
       "prompt": {
         "name": "提示词"
@@ -31176,7 +31243,7 @@
       },
       "mtp": {
         "name": "mtp",
-        "tooltip": "推测解码。可用时，auto 使用自适应原生 MTP。dflash8 和 dflash16 固定捆绑的 DFlash 验证宽度；dflash auto 会在两者之间自适应。off 使用普通生成。对于相同种子，采样输出与普通生成不同。"
+        "tooltip": "推测解码。auto 优先使用自适应原生 MTP；否则在可用时使用自适应随附 DFlash。dflash8 和 dflash16 固定随附 DFlash 的验证宽度；dflash auto 会在两者之间自适应调整。off 使用普通生成。对于相同种子，采样输出与普通生成不同。"
       },
       "prompt": {
         "name": "提示词"
@@ -31254,7 +31321,7 @@
       },
       "mtp": {
         "name": "mtp",
-        "tooltip": "推测解码。可用时，auto 使用自适应原生 MTP。dflash8 和 dflash16 固定捆绑的 DFlash 验证宽度；dflash auto 会在两者之间自适应。off 使用普通生成。对于相同种子，采样输出与普通生成不同。"
+        "tooltip": "推测解码。auto 优先使用自适应原生 MTP；否则在可用时使用自适应随附 DFlash。dflash8 和 dflash16 固定随附 DFlash 的验证宽度；dflash auto 会在两者之间自适应调整。off 使用普通生成。对于相同种子，采样输出与普通生成不同。"
       },
       "prompt": {
         "name": "提示词"
@@ -31580,7 +31647,7 @@
   },
   "TopazVideoEnhanceV2": {
     "description": "通过强大的放大和修复技术为视频注入新活力。",
-    "display_name": "Topaz 视频增强",
+    "display_name": "Topaz 视频增强（旧版）",
     "inputs": {
       "dynamic_compression_level": {
         "name": "动态压缩等级",
@@ -31609,6 +31676,51 @@
       },
       "video": {
         "name": "视频"
+      }
+    },
+    "outputs": {
+      "0": {
+        "tooltip": null
+      }
+    }
+  },
+  "TopazVideoEnhanceV3": {
+    "description": "将视频放大至全高清或 4K，并通过插帧使其运动更平滑。",
+    "display_name": "Topaz 视频增强",
+    "inputs": {
+      "interpolation_model": {
+        "name": "interpolation_model"
+      },
+      "upscaler_model": {
+        "name": "upscaler_model"
+      },
+      "upscaler_model_sharpness": {
+        "name": "锐度"
+      },
+      "upscaler_model_upscaler_resolution": {
+        "name": "放大器分辨率"
+      },
+      "video": {
+        "name": "视频"
+      }
+    },
+    "outputs": {
+      "0": {
+        "tooltip": null
+      }
+    }
+  },
+  "TopazVideoHyperion": {
+    "description": "使用 Topaz Hyperion 将 SDR 视频转换为 HDR，或将 8 位视频转换为 10 位。分辨率和帧率保持不变。",
+    "display_name": "Topaz Hyperion 视频 HDR 与位深度",
+    "inputs": {
+      "model": {
+        "name": "模型",
+        "tooltip": "HDR：将 SDR 视频转换为 10 位 HDR（PQ、BT.2020）。位深度：将 8 位视频转换为 10 位，并保持为 SDR。"
+      },
+      "video": {
+        "name": "视频",
+        "tooltip": "最多 9000 帧。"
       }
     },
     "outputs": {

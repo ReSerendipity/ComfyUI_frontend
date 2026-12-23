@@ -2060,7 +2060,7 @@
       },
       "model": {
         "name": "model",
-        "tooltip": "En yeni model ve 30 saniyeye kadar 720p ile 4k arası videolar için Seedance 2.6; 30 saniyeye kadar 480p ile 4k arası videolar için Seedance 2.5; draft_task_id çıktısı Seedance 2.5 Draft to Final Video düğümünde 1080p veya 4k nihai videoyu işleyen hızlı bir 480p önizleme için Seedance 2.5 Draft; 30 saniyeye kadar 480p ve 720p videolar için Seedance 2.5 Flash; en yüksek kalite ve 4k için Seedance 2.0; hız optimizasyonu için Fast; en hızlı ve en düşük maliyetli üretim için Mini."
+        "tooltip": "En yeni model için Seedance 2.6: 30 saniyeye kadar 720p-4k videolar; daha düşük maliyetli, 30 saniyeye kadar 720p ve 1080p videolar için Seedance 2.6 Flash; 30 saniyeye kadar 480p-4k videolar için Seedance 2.5; draft_task_id'si Seedance 2.5 Taslaktan Son Videoya düğümünde 1080p veya 4k nihai videoyu oluşturan hızlı bir 480p önizleme için Seedance 2.5 Draft; 30 saniyeye kadar 480p ve 720p videolar için Seedance 2.5 Flash; azami kalite ve 4k için Seedance 2.0; hız optimizasyonu için Fast; en hızlı, en düşük maliyetli üretim için Mini."
       },
       "model_duration": {
         "name": "süre"
@@ -2105,7 +2105,7 @@
       },
       "model": {
         "name": "model",
-        "tooltip": "En yeni model ve 30 saniyeye kadar 720p ile 4k arası videolar için Seedance 2.6; 30 saniyeye kadar 480p ile 4k arası videolar için Seedance 2.5; draft_task_id çıktısı Seedance 2.5 Draft to Final Video düğümünde 1080p veya 4k nihai videoyu işleyen hızlı bir 480p önizleme için Seedance 2.5 Draft; 30 saniyeye kadar 480p ve 720p videolar için Seedance 2.5 Flash; en yüksek kalite ve 4k için Seedance 2.0; hız optimizasyonu için Fast; en hızlı ve en düşük maliyetli üretim için Mini."
+        "tooltip": "En yeni model için Seedance 2.6: 30 saniyeye kadar 720p-4k videolar; daha düşük maliyetli, 30 saniyeye kadar 720p ve 1080p videolar için Seedance 2.6 Flash; 30 saniyeye kadar 480p-4k videolar için Seedance 2.5; draft_task_id'si Seedance 2.5 Taslaktan Son Videoya düğümünde 1080p veya 4k nihai videoyu oluşturan hızlı bir 480p önizleme için Seedance 2.5 Draft; 30 saniyeye kadar 480p ve 720p videolar için Seedance 2.5 Flash; azami kalite ve 4k için Seedance 2.0; hız optimizasyonu için Fast; en hızlı, en düşük maliyetli üretim için Mini."
       },
       "model_auto_downscale": {
         "name": "otomatik_küçültme"
@@ -2158,7 +2158,7 @@
       },
       "model": {
         "name": "model",
-        "tooltip": "En yeni model ve 30 saniyeye kadar 720p ile 4k arası videolar için Seedance 2.6; 30 saniyeye kadar 480p ile 4k arası videolar için Seedance 2.5; draft_task_id çıktısı Seedance 2.5 Draft to Final Video düğümünde 1080p veya 4k nihai videoyu işleyen hızlı bir 480p önizleme için Seedance 2.5 Draft; 30 saniyeye kadar 480p ve 720p videolar için Seedance 2.5 Flash; en yüksek kalite ve 4k için Seedance 2.0; hız optimizasyonu için Fast; en hızlı ve en düşük maliyetli üretim için Mini."
+        "tooltip": "En yeni model için Seedance 2.6: 30 saniyeye kadar 720p-4k videolar; daha düşük maliyetli, 30 saniyeye kadar 720p ve 1080p videolar için Seedance 2.6 Flash; 30 saniyeye kadar 480p-4k videolar için Seedance 2.5; draft_task_id'si Seedance 2.5 Taslaktan Son Videoya düğümünde 1080p veya 4k nihai videoyu oluşturan hızlı bir 480p önizleme için Seedance 2.5 Draft; 30 saniyeye kadar 480p ve 720p videolar için Seedance 2.5 Flash; azami kalite ve 4k için Seedance 2.0; hız optimizasyonu için Fast; en hızlı, en düşük maliyetli üretim için Mini."
       },
       "model_auto_downscale": {
         "name": "auto_downscale"
@@ -2215,7 +2215,7 @@
       },
       "model": {
         "name": "model",
-        "tooltip": "En yeni model ve 30 saniyeye kadar 720p ile 4k arası videolar için Seedance 2.6; 30 saniyeye kadar 480p ile 4k arası videolar için Seedance 2.5; draft_task_id çıktısı Seedance 2.5 Draft to Final Video düğümünde 1080p veya 4k nihai videoyu işleyen hızlı bir 480p önizleme için Seedance 2.5 Draft; 30 saniyeye kadar 480p ve 720p videolar için Seedance 2.5 Flash; en yüksek kalite ve 4k için Seedance 2.0; hız optimizasyonu için Fast; en hızlı ve en düşük maliyetli üretim için Mini."
+        "tooltip": "En yeni model için Seedance 2.6: 30 saniyeye kadar 720p-4k videolar; daha düşük maliyetli, 30 saniyeye kadar 720p ve 1080p videolar için Seedance 2.6 Flash; 30 saniyeye kadar 480p-4k videolar için Seedance 2.5; draft_task_id'si Seedance 2.5 Taslaktan Son Videoya düğümünde 1080p veya 4k nihai videoyu oluşturan hızlı bir 480p önizleme için Seedance 2.5 Draft; 30 saniyeye kadar 480p ve 720p videolar için Seedance 2.5 Flash; azami kalite ve 4k için Seedance 2.0; hız optimizasyonu için Fast; en hızlı, en düşük maliyetli üretim için Mini."
       },
       "model_duration": {
         "name": "süre"
@@ -8089,6 +8089,37 @@
       }
     }
   },
+  "ForecastCache": {
+    "description": "Son hesaplanan adımdan bu yana tahmin edilen değişim eşiğin altında kaldığında model çağrılarını atlar ve bunları son hesaplanan çağrılardan tahmin eder.",
+    "display_name": "Öngörü Önbelleği",
+    "inputs": {
+      "end_percent": {
+        "name": "end_percent",
+        "tooltip": "Bundan sonraki adımlar her zaman hesaplanır; son adımları tahmin etmek ince ayrıntılara mal olur."
+      },
+      "max_skip": {
+        "name": "max_skip",
+        "tooltip": "Arka arkaya tahmin edilen en fazla adım sayısı. İki adımın ötesine ekstrapolasyon yapmak videodaki hareketli bölümleri bulanıklaştırır; sabit görüntüler daha fazlasını tolere eder."
+      },
+      "model": {
+        "name": "model",
+        "tooltip": "Öngörü Önbelleğinin ekleneceği model."
+      },
+      "reuse_threshold": {
+        "name": "reuse_threshold",
+        "tooltip": "Bir adımın yeniden hesaplanmasından önce biriken tahmin edilen değişim; daha yüksek değer daha hızlı ancak daha az asıldır."
+      },
+      "start_percent": {
+        "name": "start_percent",
+        "tooltip": "Bundan önceki adımlar her zaman hesaplanır. Tahminin üzerine inşa edebilmesi için ayrıca üç hesaplanmış adıma ihtiyacı vardır."
+      }
+    },
+    "outputs": {
+      "0": {
+        "tooltip": "Öngörü Önbelleği eklenmiş model."
+      }
+    }
+  },
   "FrameInterpolate": {
     "display_name": "Kare Enterpolasyonu",
     "inputs": {
@@ -11466,6 +11497,42 @@
     "outputs": {
       "0": {
         "tooltip": null
+      }
+    }
+  },
+  "IdeogramLayerizeApi": {
+    "description": "Düz bir görüntüyü Ideogram Katmanlara Ayırma kullanarak arka plana ve ayrı saydam katmanlara böler.",
+    "display_name": "Ideogram Katmanlara Ayırma",
+    "inputs": {
+      "control_after_generate": {
+        "name": "oluşturmadan sonra denetle"
+      },
+      "model": {
+        "name": "model",
+        "tooltip": "Kullanılacak model."
+      },
+      "model_prompt": {
+        "name": "istem"
+      },
+      "model_resolution": {
+        "name": "çözünürlük"
+      },
+      "model_seed": {
+        "name": "tohum"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "arka plan",
+        "tooltip": "Tüm ayrılmış nesnelerin kaldırıldığı görüntü."
+      },
+      "1": {
+        "name": "katmanlar",
+        "tooltip": "Alttan üste sıralanmış, her biri kendi boyutuna kırpılmış saydam katmanlar."
+      },
+      "2": {
+        "name": "layer_stack",
+        "tooltip": "Katmanlı Görüntü Oluşturma için, arka plan ve tüm katmanlar özgün konumlarında."
       }
     }
   },
@@ -31098,7 +31165,7 @@
       },
       "mtp": {
         "name": "mtp",
-        "tooltip": "Spekülatif kod çözme. auto, kullanılabildiğinde uyarlanabilir yerel MTP kullanır. dflash8 ve dflash16, paketlenmiş DFlash doğrulama genişliğini sabitler; dflash bunlar arasında uyarlanabilir. off, normal oluşturmayı kullanır. Örneklenmiş çıktı, aynı tohum için normal oluşturmadan farklıdır."
+        "tooltip": "Spekülatif kod çözme. auto, uyarlanabilir yerel MTP'yi tercih eder; aksi hâlde mevcutsa uyarlanabilir, birlikte sunulan DFlash'ı kullanır. dflash8 ve dflash16, birlikte sunulan DFlash doğrulama genişliğini sabitler; dflash auto bunlar arasında uyarlanır. off, normal üretimi kullanır. Örneklenmiş çıktı, aynı tohum için normal üretimden farklıdır."
       },
       "prompt": {
         "name": "istem"
@@ -31176,7 +31243,7 @@
       },
       "mtp": {
         "name": "mtp",
-        "tooltip": "Spekülatif kod çözme. auto, kullanılabildiğinde uyarlanabilir yerel MTP kullanır. dflash8 ve dflash16, paketlenmiş DFlash doğrulama genişliğini sabitler; dflash bunlar arasında uyarlanabilir. off, normal oluşturmayı kullanır. Örneklenmiş çıktı, aynı tohum için normal oluşturmadan farklıdır."
+        "tooltip": "Spekülatif kod çözme. auto, uyarlanabilir yerel MTP'yi tercih eder; aksi hâlde mevcutsa uyarlanabilir, birlikte sunulan DFlash'ı kullanır. dflash8 ve dflash16, birlikte sunulan DFlash doğrulama genişliğini sabitler; dflash auto bunlar arasında uyarlanır. off, normal üretimi kullanır. Örneklenmiş çıktı, aynı tohum için normal üretimden farklıdır."
       },
       "prompt": {
         "name": "istem"
@@ -31254,7 +31321,7 @@
       },
       "mtp": {
         "name": "mtp",
-        "tooltip": "Spekülatif kod çözme. auto, kullanılabildiğinde uyarlanabilir yerel MTP kullanır. dflash8 ve dflash16, paketlenmiş DFlash doğrulama genişliğini sabitler; dflash bunlar arasında uyarlanabilir. off, normal oluşturmayı kullanır. Örneklenmiş çıktı, aynı tohum için normal oluşturmadan farklıdır."
+        "tooltip": "Spekülatif kod çözme. auto, uyarlanabilir yerel MTP'yi tercih eder; aksi hâlde mevcutsa uyarlanabilir, birlikte sunulan DFlash'ı kullanır. dflash8 ve dflash16, birlikte sunulan DFlash doğrulama genişliğini sabitler; dflash auto bunlar arasında uyarlanır. off, normal üretimi kullanır. Örneklenmiş çıktı, aynı tohum için normal üretimden farklıdır."
       },
       "prompt": {
         "name": "istem"
@@ -31580,7 +31647,7 @@
   },
   "TopazVideoEnhanceV2": {
     "description": "Güçlü yükseltme ve iyileştirme teknolojisiyle videolarınıza yeni bir soluk kazandırın.",
-    "display_name": "Topaz Video Enhance",
+    "display_name": "Topaz Video Enhance (Eski)",
     "inputs": {
       "dynamic_compression_level": {
         "name": "dinamik_sıkıştırma_seviyesi",
@@ -31609,6 +31676,51 @@
       },
       "video": {
         "name": "video"
+      }
+    },
+    "outputs": {
+      "0": {
+        "tooltip": null
+      }
+    }
+  },
+  "TopazVideoEnhanceV3": {
+    "description": "Videoyu FullHD veya 4K'ya büyütün ve kare enterpolasyonuyla hareketini yumuşatın.",
+    "display_name": "Topaz Video Enhance",
+    "inputs": {
+      "interpolation_model": {
+        "name": "interpolation_model"
+      },
+      "upscaler_model": {
+        "name": "upscaler_model"
+      },
+      "upscaler_model_sharpness": {
+        "name": "keskinlik"
+      },
+      "upscaler_model_upscaler_resolution": {
+        "name": "upscaler_resolution"
+      },
+      "video": {
+        "name": "video"
+      }
+    },
+    "outputs": {
+      "0": {
+        "tooltip": null
+      }
+    }
+  },
+  "TopazVideoHyperion": {
+    "description": "Topaz Hyperion ile SDR videoyu HDR'ye veya 8 bit videoyu 10 bite dönüştürün. Çözünürlük ve kare hızı aynı kalır.",
+    "display_name": "Topaz Hyperion Video HDR ve Bit Derinliği",
+    "inputs": {
+      "model": {
+        "name": "model",
+        "tooltip": "HDR: SDR videoyu 10 bit HDR'ye (PQ, BT.2020) dönüştürür. Bit Derinliği: 8 bit videoyu 10 bite dönüştürür ve SDR olarak tutar."
+      },
+      "video": {
+        "name": "video",
+        "tooltip": "9000 kareye kadar."
       }
     },
     "outputs": {

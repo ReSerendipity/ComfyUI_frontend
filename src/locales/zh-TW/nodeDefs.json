@@ -2060,7 +2060,7 @@
       },
       "model": {
         "name": "模型",
-        "tooltip": "Seedance 2.6：最新模型，可產生最長 30 秒的 720p 至 4k 影片；Seedance 2.5：可產生最長 30 秒的 480p 至 4k 影片；Seedance 2.5 Draft：可快速預覽 480p，其 draft_task_id 可在 Seedance 2.5 Draft 轉最終影片節點中算繪為 1080p 或 4k 最終影片；Seedance 2.5 Flash：可產生最長 30 秒的 480p 與 720p 影片；Seedance 2.0：提供最高品質與 4k；Fast：針對速度最佳化；Mini：產生速度最快且成本最低。"
+        "tooltip": "Seedance 2.6 適用於最新模型，可生成最長 30 秒的 720p 至 4k 影片；Seedance 2.6 Flash 適用於成本較低、最長 30 秒的 720p 與 1080p 影片；Seedance 2.5 適用於最長 30 秒的 480p 至 4k 影片；Seedance 2.5 Draft 可快速預覽 480p 影片，其 draft_task_id 可在 Seedance 2.5 Draft to Final Video 節點中算繪 1080p 或 4k 最終影片；Seedance 2.5 Flash 適用於最長 30 秒的 480p 與 720p 影片；Seedance 2.0 適用於最高品質與 4k；Fast 針對速度最佳化；Mini 可進行最快速、成本最低的生成。"
       },
       "model_duration": {
         "name": "時長"
@@ -2105,7 +2105,7 @@
       },
       "model": {
         "name": "模型",
-        "tooltip": "Seedance 2.6：最新模型，可產生最長 30 秒的 720p 至 4k 影片；Seedance 2.5：可產生最長 30 秒的 480p 至 4k 影片；Seedance 2.5 Draft：可快速預覽 480p，其 draft_task_id 可在 Seedance 2.5 Draft 轉最終影片節點中算繪為 1080p 或 4k 最終影片；Seedance 2.5 Flash：可產生最長 30 秒的 480p 與 720p 影片；Seedance 2.0：提供最高品質與 4k；Fast：針對速度最佳化；Mini：產生速度最快且成本最低。"
+        "tooltip": "Seedance 2.6 適用於最新模型，可生成最長 30 秒的 720p 至 4k 影片；Seedance 2.6 Flash 適用於成本較低、最長 30 秒的 720p 與 1080p 影片；Seedance 2.5 適用於最長 30 秒的 480p 至 4k 影片；Seedance 2.5 Draft 可快速預覽 480p 影片，其 draft_task_id 可在 Seedance 2.5 Draft to Final Video 節點中算繪 1080p 或 4k 最終影片；Seedance 2.5 Flash 適用於最長 30 秒的 480p 與 720p 影片；Seedance 2.0 適用於最高品質與 4k；Fast 針對速度最佳化；Mini 可進行最快速、成本最低的生成。"
       },
       "model_auto_downscale": {
         "name": "自動縮小"
@@ -2158,7 +2158,7 @@
       },
       "model": {
         "name": "模型",
-        "tooltip": "Seedance 2.6：最新模型，可產生最長 30 秒的 720p 至 4k 影片；Seedance 2.5：可產生最長 30 秒的 480p 至 4k 影片；Seedance 2.5 Draft：可快速預覽 480p，其 draft_task_id 可在 Seedance 2.5 Draft 轉最終影片節點中算繪為 1080p 或 4k 最終影片；Seedance 2.5 Flash：可產生最長 30 秒的 480p 與 720p 影片；Seedance 2.0：提供最高品質與 4k；Fast：針對速度最佳化；Mini：產生速度最快且成本最低。"
+        "tooltip": "Seedance 2.6 適用於最新模型，可生成最長 30 秒的 720p 至 4k 影片；Seedance 2.6 Flash 適用於成本較低、最長 30 秒的 720p 與 1080p 影片；Seedance 2.5 適用於最長 30 秒的 480p 至 4k 影片；Seedance 2.5 Draft 可快速預覽 480p 影片，其 draft_task_id 可在 Seedance 2.5 Draft to Final Video 節點中算繪 1080p 或 4k 最終影片；Seedance 2.5 Flash 適用於最長 30 秒的 480p 與 720p 影片；Seedance 2.0 適用於最高品質與 4k；Fast 針對速度最佳化；Mini 可進行最快速、成本最低的生成。"
       },
       "model_auto_downscale": {
         "name": "自動縮小"
@@ -2215,7 +2215,7 @@
       },
       "model": {
         "name": "模型",
-        "tooltip": "Seedance 2.6：最新模型，可產生最長 30 秒的 720p 至 4k 影片；Seedance 2.5：可產生最長 30 秒的 480p 至 4k 影片；Seedance 2.5 Draft：可快速預覽 480p，其 draft_task_id 可在 Seedance 2.5 Draft 轉最終影片節點中算繪為 1080p 或 4k 最終影片；Seedance 2.5 Flash：可產生最長 30 秒的 480p 與 720p 影片；Seedance 2.0：提供最高品質與 4k；Fast：針對速度最佳化；Mini：產生速度最快且成本最低。"
+        "tooltip": "Seedance 2.6 適用於最新模型，可生成最長 30 秒的 720p 至 4k 影片；Seedance 2.6 Flash 適用於成本較低、最長 30 秒的 720p 與 1080p 影片；Seedance 2.5 適用於最長 30 秒的 480p 至 4k 影片；Seedance 2.5 Draft 可快速預覽 480p 影片，其 draft_task_id 可在 Seedance 2.5 Draft to Final Video 節點中算繪 1080p 或 4k 最終影片；Seedance 2.5 Flash 適用於最長 30 秒的 480p 與 720p 影片；Seedance 2.0 適用於最高品質與 4k；Fast 針對速度最佳化；Mini 可進行最快速、成本最低的生成。"
       },
       "model_duration": {
         "name": "時長"
@@ -8089,6 +8089,37 @@
       }
     }
   },
+  "ForecastCache": {
+    "description": "自上次計算步驟以來的預測變化量低於閾值時，略過模型呼叫，並根據上次已計算的呼叫結果進行預測。",
+    "display_name": "預測快取",
+    "inputs": {
+      "end_percent": {
+        "name": "end_percent",
+        "tooltip": "從此處開始的步驟一律會計算；預測最後幾個步驟會犧牲精細細節。"
+      },
+      "max_skip": {
+        "name": "max_skip",
+        "tooltip": "可連續預測的最多步驟數。外推超過兩個步驟會使影片中移動的部分變得模糊；靜態影像可容許更多步驟。"
+      },
+      "model": {
+        "name": "模型",
+        "tooltip": "要加入預測快取的模型。"
+      },
+      "reuse_threshold": {
+        "name": "reuse_threshold",
+        "tooltip": "再次計算步驟前累積的預測變化量；數值越高越快，但忠實度越低。"
+      },
+      "start_percent": {
+        "name": "start_percent",
+        "tooltip": "此處之前的步驟一律會計算。預測也需要三個已計算的步驟作為基礎。"
+      }
+    },
+    "outputs": {
+      "0": {
+        "tooltip": "已套用預測快取的模型。"
+      }
+    }
+  },
   "FrameInterpolate": {
     "display_name": "影格插值",
     "inputs": {
@@ -11466,6 +11497,42 @@
     "outputs": {
       "0": {
         "tooltip": null
+      }
+    }
+  },
+  "IdeogramLayerizeApi": {
+    "description": "使用 Ideogram Layerize 將平面影像拆分為背景與個別透明圖層。",
+    "display_name": "Ideogram 圖層化",
+    "inputs": {
+      "control_after_generate": {
+        "name": "生成後控制"
+      },
+      "model": {
+        "name": "模型",
+        "tooltip": "要使用的模型。"
+      },
+      "model_prompt": {
+        "name": "提示詞"
+      },
+      "model_resolution": {
+        "name": "解析度"
+      },
+      "model_seed": {
+        "name": "種子"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "背景",
+        "tooltip": "已移除所有分離物件的影像。"
+      },
+      "1": {
+        "name": "圖層",
+        "tooltip": "由下至上排列的透明圖層，每個圖層皆裁切為自身尺寸。"
+      },
+      "2": {
+        "name": "layer_stack",
+        "tooltip": "位於原始位置的背景與所有圖層，可供 Create Layered Image 使用。"
       }
     }
   },
@@ -31098,7 +31165,7 @@
       },
       "mtp": {
         "name": "mtp",
-        "tooltip": "推測式解碼。可用時，auto 會使用自適應原生 MTP。dflash8 和 dflash16 會固定內建 DFlash 驗證寬度；dflash 會在兩者之間自動調整。off 使用一般生成。相同種子下，採樣輸出與一般生成不同。"
+        "tooltip": "推測式解碼。auto 優先使用自適應原生 MTP，否則會在可用時使用自適應內建 DFlash。dflash8 與 dflash16 固定內建 DFlash 的驗證寬度；dflash auto 會在兩者之間自適應調整。off 使用一般生成方式。相同 seed 的取樣輸出會與一般生成方式不同。"
       },
       "prompt": {
         "name": "提示詞"
@@ -31176,7 +31243,7 @@
       },
       "mtp": {
         "name": "mtp",
-        "tooltip": "推測式解碼。可用時，auto 會使用自適應原生 MTP。dflash8 和 dflash16 會固定內建 DFlash 驗證寬度；dflash 會在兩者之間自動調整。off 使用一般生成。相同種子下，採樣輸出與一般生成不同。"
+        "tooltip": "推測式解碼。auto 優先使用自適應原生 MTP，否則會在可用時使用自適應內建 DFlash。dflash8 與 dflash16 固定內建 DFlash 的驗證寬度；dflash auto 會在兩者之間自適應調整。off 使用一般生成方式。相同 seed 的取樣輸出會與一般生成方式不同。"
       },
       "prompt": {
         "name": "提示詞"
@@ -31254,7 +31321,7 @@
       },
       "mtp": {
         "name": "mtp",
-        "tooltip": "推測式解碼。可用時，auto 會使用自適應原生 MTP。dflash8 和 dflash16 會固定內建 DFlash 驗證寬度；dflash 會在兩者之間自動調整。off 使用一般生成。相同種子下，採樣輸出與一般生成不同。"
+        "tooltip": "推測式解碼。auto 優先使用自適應原生 MTP，否則會在可用時使用自適應內建 DFlash。dflash8 與 dflash16 固定內建 DFlash 的驗證寬度；dflash auto 會在兩者之間自適應調整。off 使用一般生成方式。相同 seed 的取樣輸出會與一般生成方式不同。"
       },
       "prompt": {
         "name": "提示詞"
@@ -31580,7 +31647,7 @@
   },
   "TopazVideoEnhanceV2": {
     "description": "以強大的升頻與修復技術為影片注入新生命。",
-    "display_name": "Topaz 影片增強",
+    "display_name": "Topaz Video Enhance（舊版）",
     "inputs": {
       "dynamic_compression_level": {
         "name": "動態壓縮等級",
@@ -31609,6 +31676,51 @@
       },
       "video": {
         "name": "影片"
+      }
+    },
+    "outputs": {
+      "0": {
+        "tooltip": null
+      }
+    }
+  },
+  "TopazVideoEnhanceV3": {
+    "description": "將影片升級至 FullHD 或 4K，並透過影格插補使其動作更流暢。",
+    "display_name": "Topaz Video Enhance",
+    "inputs": {
+      "interpolation_model": {
+        "name": "interpolation_model"
+      },
+      "upscaler_model": {
+        "name": "upscaler_model"
+      },
+      "upscaler_model_sharpness": {
+        "name": "清晰度"
+      },
+      "upscaler_model_upscaler_resolution": {
+        "name": "放大解析度"
+      },
+      "video": {
+        "name": "影片"
+      }
+    },
+    "outputs": {
+      "0": {
+        "tooltip": null
+      }
+    }
+  },
+  "TopazVideoHyperion": {
+    "description": "使用 Topaz Hyperion 將 SDR 影片轉換為 HDR，或將 8 位元影片轉換為 10 位元。解析度與影格率維持不變。",
+    "display_name": "Topaz Hyperion 影片 HDR 與位元深度",
+    "inputs": {
+      "model": {
+        "name": "模型",
+        "tooltip": "HDR：將 SDR 影片轉換為 10 位元 HDR（PQ、BT.2020）。位元深度：將 8 位元影片轉換為 10 位元，並維持為 SDR。"
+      },
+      "video": {
+        "name": "影片",
+        "tooltip": "最多 9000 個影格。"
       }
     },
     "outputs": {

@@ -2060,7 +2060,7 @@
       },
       "model": {
         "name": "モデル",
-        "tooltip": "最新モデルにはSeedance 2.6（最大30秒、720p～4kの動画）。Seedance 2.5は最大30秒、480p～4kの動画用。Seedance 2.5 Draftは高速な480pプレビュー用で、そのdraft_task_idによりSeedance 2.5 Draftから最終動画ノードで1080pまたは4kの最終動画をレンダリングします。Seedance 2.5 Flashは最大30秒、480pおよび720pの動画用。Seedance 2.0は最高品質および4k用。Fastは速度最適化用。Miniは最速かつ最低コストの生成用。"
+        "tooltip": "最新モデルには Seedance 2.6（最大30秒の720p～4k動画）、低コストの最大30秒の720pおよび1080p動画には Seedance 2.6 Flash、最大30秒の480p～4k動画には Seedance 2.5、迅速な480pプレビューには Seedance 2.5 Draft（その draft_task_id は Seedance 2.5 Draft to Final Video ノードで1080pまたは4kの最終動画をレンダリング）、最大30秒の480pおよび720p動画には Seedance 2.5 Flash、最高品質および4kには Seedance 2.0、速度最適化には Fast、最速・最低コストの生成には Mini を使用します。"
       },
       "model_duration": {
         "name": "継続時間"
@@ -2105,7 +2105,7 @@
       },
       "model": {
         "name": "モデル",
-        "tooltip": "最新モデルにはSeedance 2.6（最大30秒、720p～4kの動画）。Seedance 2.5は最大30秒、480p～4kの動画用。Seedance 2.5 Draftは高速な480pプレビュー用で、そのdraft_task_idによりSeedance 2.5 Draftから最終動画ノードで1080pまたは4kの最終動画をレンダリングします。Seedance 2.5 Flashは最大30秒、480pおよび720pの動画用。Seedance 2.0は最高品質および4k用。Fastは速度最適化用。Miniは最速かつ最低コストの生成用。"
+        "tooltip": "最新モデルには Seedance 2.6（最大30秒の720p～4k動画）、低コストの最大30秒の720pおよび1080p動画には Seedance 2.6 Flash、最大30秒の480p～4k動画には Seedance 2.5、迅速な480pプレビューには Seedance 2.5 Draft（その draft_task_id は Seedance 2.5 Draft to Final Video ノードで1080pまたは4kの最終動画をレンダリング）、最大30秒の480pおよび720p動画には Seedance 2.5 Flash、最高品質および4kには Seedance 2.0、速度最適化には Fast、最速・最低コストの生成には Mini を使用します。"
       },
       "model_auto_downscale": {
         "name": "自動ダウンスケール"
@@ -2158,7 +2158,7 @@
       },
       "model": {
         "name": "モデル",
-        "tooltip": "最新モデルにはSeedance 2.6（最大30秒、720p～4kの動画）。Seedance 2.5は最大30秒、480p～4kの動画用。Seedance 2.5 Draftは高速な480pプレビュー用で、そのdraft_task_idによりSeedance 2.5 Draftから最終動画ノードで1080pまたは4kの最終動画をレンダリングします。Seedance 2.5 Flashは最大30秒、480pおよび720pの動画用。Seedance 2.0は最高品質および4k用。Fastは速度最適化用。Miniは最速かつ最低コストの生成用。"
+        "tooltip": "最新モデルには Seedance 2.6（最大30秒の720p～4k動画）、低コストの最大30秒の720pおよび1080p動画には Seedance 2.6 Flash、最大30秒の480p～4k動画には Seedance 2.5、迅速な480pプレビューには Seedance 2.5 Draft（その draft_task_id は Seedance 2.5 Draft to Final Video ノードで1080pまたは4kの最終動画をレンダリング）、最大30秒の480pおよび720p動画には Seedance 2.5 Flash、最高品質および4kには Seedance 2.0、速度最適化には Fast、最速・最低コストの生成には Mini を使用します。"
       },
       "model_auto_downscale": {
         "name": "自動ダウンスケール"
@@ -2215,7 +2215,7 @@
       },
       "model": {
         "name": "モデル",
-        "tooltip": "最新モデルにはSeedance 2.6（最大30秒、720p～4kの動画）。Seedance 2.5は最大30秒、480p～4kの動画用。Seedance 2.5 Draftは高速な480pプレビュー用で、そのdraft_task_idによりSeedance 2.5 Draftから最終動画ノードで1080pまたは4kの最終動画をレンダリングします。Seedance 2.5 Flashは最大30秒、480pおよび720pの動画用。Seedance 2.0は最高品質および4k用。Fastは速度最適化用。Miniは最速かつ最低コストの生成用。"
+        "tooltip": "最新モデルには Seedance 2.6（最大30秒の720p～4k動画）、低コストの最大30秒の720pおよび1080p動画には Seedance 2.6 Flash、最大30秒の480p～4k動画には Seedance 2.5、迅速な480pプレビューには Seedance 2.5 Draft（その draft_task_id は Seedance 2.5 Draft to Final Video ノードで1080pまたは4kの最終動画をレンダリング）、最大30秒の480pおよび720p動画には Seedance 2.5 Flash、最高品質および4kには Seedance 2.0、速度最適化には Fast、最速・最低コストの生成には Mini を使用します。"
       },
       "model_duration": {
         "name": "継続時間"
@@ -8089,6 +8089,37 @@
       }
     }
   },
+  "ForecastCache": {
+    "description": "最後に計算されたステップ以降の予測変化量がしきい値未満である間はモデル呼び出しをスキップし、最後に計算された呼び出しから予測します。",
+    "display_name": "予測キャッシュ",
+    "inputs": {
+      "end_percent": {
+        "name": "終了パーセント",
+        "tooltip": "これ以降のステップは常に計算されます。最後のステップを予測すると、細部の精度が損なわれます。"
+      },
+      "max_skip": {
+        "name": "最大スキップ数",
+        "tooltip": "連続して予測する最大ステップ数です。2ステップを超えて外挿すると動画の動く部分がぼやけますが、静止画ではより多く許容されます。"
+      },
+      "model": {
+        "name": "モデル",
+        "tooltip": "Forecast Cache を追加するモデル。"
+      },
+      "reuse_threshold": {
+        "name": "再利用しきい値",
+        "tooltip": "ステップを再計算するまでの累積予測変化量です。値を高くすると高速になりますが、忠実度は低下します。"
+      },
+      "start_percent": {
+        "name": "開始パーセント",
+        "tooltip": "これより前のステップは常に計算されます。予測の構築には、計算済みのステップも3つ必要です。"
+      }
+    },
+    "outputs": {
+      "0": {
+        "tooltip": "Forecast Cache を適用したモデル。"
+      }
+    }
+  },
   "FrameInterpolate": {
     "display_name": "フレーム補間",
     "inputs": {
@@ -11466,6 +11497,42 @@
     "outputs": {
       "0": {
         "tooltip": null
+      }
+    }
+  },
+  "IdeogramLayerizeApi": {
+    "description": "Ideogram Layerize を使用して、平面画像を背景と個別の透明レイヤーに分割します。",
+    "display_name": "Ideogram レイヤー化",
+    "inputs": {
+      "control_after_generate": {
+        "name": "生成後の制御"
+      },
+      "model": {
+        "name": "モデル",
+        "tooltip": "使用するモデル。"
+      },
+      "model_prompt": {
+        "name": "プロンプト"
+      },
+      "model_resolution": {
+        "name": "解像度"
+      },
+      "model_seed": {
+        "name": "シード"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "背景",
+        "tooltip": "分離されたすべてのオブジェクトを削除した画像。"
+      },
+      "1": {
+        "name": "レイヤー",
+        "tooltip": "下から上の順に並んだ透明レイヤー。それぞれ固有のサイズに切り抜かれます。"
+      },
+      "2": {
+        "name": "レイヤースタック",
+        "tooltip": "Create Layered Image 用に、背景とすべてのレイヤーを元の位置に配置したもの。"
       }
     }
   },
@@ -31098,7 +31165,7 @@
       },
       "mtp": {
         "name": "mtp",
-        "tooltip": "投機的デコーディング。autoは利用可能な場合、適応型ネイティブMTPを使用します。dflash8とdflash16はバンドルされたDFlashの検証幅を固定し、dflash autoは両者の間で適応します。offは通常の生成を使用します。サンプリングされた出力は、同じシードでも通常の生成とは異なります。"
+        "tooltip": "投機的デコーディング。auto は適応型ネイティブ MTP を優先し、利用できない場合は適応型の同梱 DFlash を使用します。dflash8 と dflash16 は同梱 DFlash の検証幅を固定します。dflash auto はその間で適応します。off は通常の生成を使用します。サンプリングされた出力は、同じシードでも通常の生成とは異なります。"
       },
       "prompt": {
         "name": "プロンプト"
@@ -31176,7 +31243,7 @@
       },
       "mtp": {
         "name": "mtp",
-        "tooltip": "投機的デコーディング。autoは利用可能な場合、適応型ネイティブMTPを使用します。dflash8とdflash16はバンドルされたDFlashの検証幅を固定し、dflash autoは両者の間で適応します。offは通常の生成を使用します。サンプリングされた出力は、同じシードでも通常の生成とは異なります。"
+        "tooltip": "投機的デコーディング。auto は適応型ネイティブ MTP を優先し、利用できない場合は適応型の同梱 DFlash を使用します。dflash8 と dflash16 は同梱 DFlash の検証幅を固定します。dflash auto はその間で適応します。off は通常の生成を使用します。サンプリングされた出力は、同じシードでも通常の生成とは異なります。"
       },
       "prompt": {
         "name": "プロンプト"
@@ -31254,7 +31321,7 @@
       },
       "mtp": {
         "name": "mtp",
-        "tooltip": "投機的デコーディング。autoは利用可能な場合、適応型ネイティブMTPを使用します。dflash8とdflash16はバンドルされたDFlashの検証幅を固定し、dflash autoは両者の間で適応します。offは通常の生成を使用します。サンプリングされた出力は、同じシードでも通常の生成とは異なります。"
+        "tooltip": "投機的デコーディング。auto は適応型ネイティブ MTP を優先し、利用できない場合は適応型の同梱 DFlash を使用します。dflash8 と dflash16 は同梱 DFlash の検証幅を固定します。dflash auto はその間で適応します。off は通常の生成を使用します。サンプリングされた出力は、同じシードでも通常の生成とは異なります。"
       },
       "prompt": {
         "name": "プロンプト"
@@ -31580,7 +31647,7 @@
   },
   "TopazVideoEnhanceV2": {
     "description": "強力なアップスケーリングと復元技術でビデオに新たな命を吹き込みます。",
-    "display_name": "Topaz Video Enhance",
+    "display_name": "Topaz Video Enhance（レガシー）",
     "inputs": {
       "dynamic_compression_level": {
         "name": "ダイナミック圧縮レベル",
@@ -31609,6 +31676,51 @@
       },
       "video": {
         "name": "ビデオ"
+      }
+    },
+    "outputs": {
+      "0": {
+        "tooltip": null
+      }
+    }
+  },
+  "TopazVideoEnhanceV3": {
+    "description": "動画をFullHDまたは4Kにアップスケールし、フレーム補間で動きを滑らかにします。",
+    "display_name": "Topaz Video Enhance",
+    "inputs": {
+      "interpolation_model": {
+        "name": "補間モデル"
+      },
+      "upscaler_model": {
+        "name": "アップスケーラーモデル"
+      },
+      "upscaler_model_sharpness": {
+        "name": "シャープネス"
+      },
+      "upscaler_model_upscaler_resolution": {
+        "name": "アップスケーラーの解像度"
+      },
+      "video": {
+        "name": "動画"
+      }
+    },
+    "outputs": {
+      "0": {
+        "tooltip": null
+      }
+    }
+  },
+  "TopazVideoHyperion": {
+    "description": "Topaz Hyperion を使用して、SDR ビデオを HDR に、または 8 ビットビデオを 10 ビットに変換します。解像度とフレームレートは変わりません。",
+    "display_name": "Topaz Hyperion ビデオ HDR・ビット深度",
+    "inputs": {
+      "model": {
+        "name": "モデル",
+        "tooltip": "HDR: SDR ビデオを 10 ビット HDR（PQ、BT.2020）に変換します。ビット深度: 8 ビットビデオを 10 ビットに変換し、SDR のまま維持します。"
+      },
+      "video": {
+        "name": "ビデオ",
+        "tooltip": "最大 9000 フレーム。"
       }
     },
     "outputs": {

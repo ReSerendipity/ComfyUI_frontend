@@ -2060,7 +2060,7 @@
       },
       "model": {
         "name": "model",
-        "tooltip": "Seedance 2.6 für das neueste Modell und Videos von 720p bis 4k mit bis zu 30 Sekunden; Seedance 2.5 für Videos von 480p bis 4k mit bis zu 30 Sekunden; Seedance 2.5 Draft für eine schnelle 480p-Vorschau, deren draft_task_id das 1080p- oder 4k-Endergebnis im Node „Seedance 2.5 Draft to Final Video“ rendert; Seedance 2.5 Flash für 480p- und 720p-Videos mit bis zu 30 Sekunden; Seedance 2.0 für maximale Qualität und 4k; Fast für Geschwindigkeitsoptimierung; Mini für die schnellste und kostengünstigste Generierung."
+        "tooltip": "Seedance 2.6 für das neueste Modell, 720p- bis 4k-Videos mit bis zu 30 Sekunden; Seedance 2.6 Flash für kostengünstigere 720p- und 1080p-Videos mit bis zu 30 Sekunden; Seedance 2.5 für 480p- bis 4k-Videos mit bis zu 30 Sekunden; Seedance 2.5 Draft für eine schnelle 480p-Vorschau, deren draft_task_id das finale 1080p- oder 4k-Video im Node Seedance 2.5 Draft to Final Video rendert; Seedance 2.5 Flash für 480p- und 720p-Videos mit bis zu 30 Sekunden; Seedance 2.0 für maximale Qualität und 4k; Fast zur Geschwindigkeitsoptimierung; Mini für die schnellste, kostengünstigste Generierung."
       },
       "model_duration": {
         "name": "Dauer"
@@ -2105,7 +2105,7 @@
       },
       "model": {
         "name": "Modell",
-        "tooltip": "Seedance 2.6 für das neueste Modell und Videos von 720p bis 4k mit bis zu 30 Sekunden; Seedance 2.5 für Videos von 480p bis 4k mit bis zu 30 Sekunden; Seedance 2.5 Draft für eine schnelle 480p-Vorschau, deren draft_task_id das 1080p- oder 4k-Endergebnis im Node „Seedance 2.5 Draft to Final Video“ rendert; Seedance 2.5 Flash für 480p- und 720p-Videos mit bis zu 30 Sekunden; Seedance 2.0 für maximale Qualität und 4k; Fast für Geschwindigkeitsoptimierung; Mini für die schnellste und kostengünstigste Generierung."
+        "tooltip": "Seedance 2.6 für das neueste Modell, 720p- bis 4k-Videos mit bis zu 30 Sekunden; Seedance 2.6 Flash für kostengünstigere 720p- und 1080p-Videos mit bis zu 30 Sekunden; Seedance 2.5 für 480p- bis 4k-Videos mit bis zu 30 Sekunden; Seedance 2.5 Draft für eine schnelle 480p-Vorschau, deren draft_task_id das finale 1080p- oder 4k-Video im Node Seedance 2.5 Draft to Final Video rendert; Seedance 2.5 Flash für 480p- und 720p-Videos mit bis zu 30 Sekunden; Seedance 2.0 für maximale Qualität und 4k; Fast zur Geschwindigkeitsoptimierung; Mini für die schnellste, kostengünstigste Generierung."
       },
       "model_auto_downscale": {
         "name": "auto_downscale"
@@ -2158,7 +2158,7 @@
       },
       "model": {
         "name": "Modell",
-        "tooltip": "Seedance 2.6 für das neueste Modell und Videos von 720p bis 4k mit bis zu 30 Sekunden; Seedance 2.5 für Videos von 480p bis 4k mit bis zu 30 Sekunden; Seedance 2.5 Draft für eine schnelle 480p-Vorschau, deren draft_task_id das 1080p- oder 4k-Endergebnis im Node „Seedance 2.5 Draft to Final Video“ rendert; Seedance 2.5 Flash für 480p- und 720p-Videos mit bis zu 30 Sekunden; Seedance 2.0 für maximale Qualität und 4k; Fast für Geschwindigkeitsoptimierung; Mini für die schnellste und kostengünstigste Generierung."
+        "tooltip": "Seedance 2.6 für das neueste Modell, 720p- bis 4k-Videos mit bis zu 30 Sekunden; Seedance 2.6 Flash für kostengünstigere 720p- und 1080p-Videos mit bis zu 30 Sekunden; Seedance 2.5 für 480p- bis 4k-Videos mit bis zu 30 Sekunden; Seedance 2.5 Draft für eine schnelle 480p-Vorschau, deren draft_task_id das finale 1080p- oder 4k-Video im Node Seedance 2.5 Draft to Final Video rendert; Seedance 2.5 Flash für 480p- und 720p-Videos mit bis zu 30 Sekunden; Seedance 2.0 für maximale Qualität und 4k; Fast zur Geschwindigkeitsoptimierung; Mini für die schnellste, kostengünstigste Generierung."
       },
       "model_auto_downscale": {
         "name": "auto_downscale"
@@ -2215,7 +2215,7 @@
       },
       "model": {
         "name": "Modell",
-        "tooltip": "Seedance 2.6 für das neueste Modell und Videos von 720p bis 4k mit bis zu 30 Sekunden; Seedance 2.5 für Videos von 480p bis 4k mit bis zu 30 Sekunden; Seedance 2.5 Draft für eine schnelle 480p-Vorschau, deren draft_task_id das 1080p- oder 4k-Endergebnis im Node „Seedance 2.5 Draft to Final Video“ rendert; Seedance 2.5 Flash für 480p- und 720p-Videos mit bis zu 30 Sekunden; Seedance 2.0 für maximale Qualität und 4k; Fast für Geschwindigkeitsoptimierung; Mini für die schnellste und kostengünstigste Generierung."
+        "tooltip": "Seedance 2.6 für das neueste Modell, 720p- bis 4k-Videos mit bis zu 30 Sekunden; Seedance 2.6 Flash für kostengünstigere 720p- und 1080p-Videos mit bis zu 30 Sekunden; Seedance 2.5 für 480p- bis 4k-Videos mit bis zu 30 Sekunden; Seedance 2.5 Draft für eine schnelle 480p-Vorschau, deren draft_task_id das finale 1080p- oder 4k-Video im Node Seedance 2.5 Draft to Final Video rendert; Seedance 2.5 Flash für 480p- und 720p-Videos mit bis zu 30 Sekunden; Seedance 2.0 für maximale Qualität und 4k; Fast zur Geschwindigkeitsoptimierung; Mini für die schnellste, kostengünstigste Generierung."
       },
       "model_duration": {
         "name": "Dauer"
@@ -8089,6 +8089,37 @@
       }
     }
   },
+  "ForecastCache": {
+    "description": "Überspringt Modellaufrufe, solange die vorhergesagte Änderung seit dem letzten berechneten Schritt unter dem Schwellenwert bleibt, und prognostiziert sie anhand der letzten berechneten Aufrufe.",
+    "display_name": "Forecast-Cache",
+    "inputs": {
+      "end_percent": {
+        "name": "end_percent",
+        "tooltip": "Schritte ab diesem Punkt werden immer berechnet; die Prognose der letzten Schritte kostet feine Details."
+      },
+      "max_skip": {
+        "name": "max_skip",
+        "tooltip": "Maximal aufeinanderfolgende prognostizierte Schritte. Eine Extrapolation über mehr als zwei Schritte verwischt bewegte Teile eines Videos; Standbilder vertragen mehr."
+      },
+      "model": {
+        "name": "Modell",
+        "tooltip": "Das Modell, dem Forecast-Cache hinzugefügt werden soll."
+      },
+      "reuse_threshold": {
+        "name": "reuse_threshold",
+        "tooltip": "Akkumulierte vorhergesagte Änderung, bevor ein Schritt erneut berechnet wird; höher ist schneller und weniger originalgetreu."
+      },
+      "start_percent": {
+        "name": "start_percent",
+        "tooltip": "Schritte davor werden immer berechnet. Die Prognose benötigt außerdem drei berechnete Schritte als Grundlage."
+      }
+    },
+    "outputs": {
+      "0": {
+        "tooltip": "Das Modell mit Forecast-Cache."
+      }
+    }
+  },
   "FrameInterpolate": {
     "display_name": "Frame-Interpolationsmodell ausführen",
     "inputs": {
@@ -11466,6 +11497,42 @@
     "outputs": {
       "0": {
         "tooltip": null
+      }
+    }
+  },
+  "IdeogramLayerizeApi": {
+    "description": "Teilt ein flaches Bild mit Ideogram Layerize in einen Hintergrund und separate transparente Ebenen auf.",
+    "display_name": "Ideogram Layerize",
+    "inputs": {
+      "control_after_generate": {
+        "name": "Steuerung nach Generierung"
+      },
+      "model": {
+        "name": "Modell",
+        "tooltip": "Zu verwendendes Modell."
+      },
+      "model_prompt": {
+        "name": "Prompt"
+      },
+      "model_resolution": {
+        "name": "Auflösung"
+      },
+      "model_seed": {
+        "name": "Seed"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "Hintergrund",
+        "tooltip": "Das Bild, aus dem alle separierten Objekte entfernt wurden."
+      },
+      "1": {
+        "name": "Ebenen",
+        "tooltip": "Transparente Ebenen von unten nach oben, jede auf ihre eigene Größe zugeschnitten."
+      },
+      "2": {
+        "name": "layer_stack",
+        "tooltip": "Der Hintergrund und alle Ebenen an ihren ursprünglichen Positionen, für Create Layered Image."
       }
     }
   },
@@ -31098,7 +31165,7 @@
       },
       "mtp": {
         "name": "mtp",
-        "tooltip": "Spekulatives Decoding. auto verwendet adaptives natives MTP, wenn verfügbar. dflash8 und dflash16 legen die gebündelte DFlash-Verifizierungsbreite fest; dflash auto passt sie zwischen beiden an. off verwendet die normale Generierung. Die gesampelte Ausgabe unterscheidet sich bei demselben Seed von der normalen Generierung."
+        "tooltip": "Spekulatives Decoding. auto bevorzugt adaptives natives MTP, andernfalls adaptives gebündeltes DFlash, sofern verfügbar. dflash8 und dflash16 legen die gebündelte DFlash-Verifikationsbreite fest; dflash passt sich automatisch zwischen ihnen an. off verwendet die gewöhnliche Generierung. Die per Sampling erzeugte Ausgabe unterscheidet sich bei demselben Seed von der gewöhnlichen Generierung."
       },
       "prompt": {
         "name": "Prompt"
@@ -31176,7 +31243,7 @@
       },
       "mtp": {
         "name": "mtp",
-        "tooltip": "Spekulatives Decoding. auto verwendet adaptives natives MTP, wenn verfügbar. dflash8 und dflash16 legen die gebündelte DFlash-Verifizierungsbreite fest; dflash auto passt sie zwischen beiden an. off verwendet die normale Generierung. Die gesampelte Ausgabe unterscheidet sich bei demselben Seed von der normalen Generierung."
+        "tooltip": "Spekulatives Decoding. auto bevorzugt adaptives natives MTP, andernfalls adaptives gebündeltes DFlash, sofern verfügbar. dflash8 und dflash16 legen die gebündelte DFlash-Verifikationsbreite fest; dflash passt sich automatisch zwischen ihnen an. off verwendet die gewöhnliche Generierung. Die per Sampling erzeugte Ausgabe unterscheidet sich bei demselben Seed von der gewöhnlichen Generierung."
       },
       "prompt": {
         "name": "Prompt"
@@ -31254,7 +31321,7 @@
       },
       "mtp": {
         "name": "mtp",
-        "tooltip": "Spekulatives Decoding. auto verwendet adaptives natives MTP, wenn verfügbar. dflash8 und dflash16 legen die gebündelte DFlash-Verifizierungsbreite fest; dflash auto passt sie zwischen beiden an. off verwendet die normale Generierung. Die gesampelte Ausgabe unterscheidet sich bei demselben Seed von der normalen Generierung."
+        "tooltip": "Spekulatives Decoding. auto bevorzugt adaptives natives MTP, andernfalls adaptives gebündeltes DFlash, sofern verfügbar. dflash8 und dflash16 legen die gebündelte DFlash-Verifikationsbreite fest; dflash passt sich automatisch zwischen ihnen an. off verwendet die gewöhnliche Generierung. Die per Sampling erzeugte Ausgabe unterscheidet sich bei demselben Seed von der gewöhnlichen Generierung."
       },
       "prompt": {
         "name": "Prompt"
@@ -31580,7 +31647,7 @@
   },
   "TopazVideoEnhanceV2": {
     "description": "Verleihen Sie Videos mit leistungsstarker Upscaling- und Wiederherstellungstechnologie neues Leben.",
-    "display_name": "Topaz Video Enhance",
+    "display_name": "Topaz Video Enhance (Legacy)",
     "inputs": {
       "dynamic_compression_level": {
         "name": "Dynamische Komprimierungsstufe",
@@ -31609,6 +31676,51 @@
       },
       "video": {
         "name": "Video"
+      }
+    },
+    "outputs": {
+      "0": {
+        "tooltip": null
+      }
+    }
+  },
+  "TopazVideoEnhanceV3": {
+    "description": "Skaliert Video auf FullHD oder 4K hoch und glättet seine Bewegung mittels Frame-Interpolation.",
+    "display_name": "Topaz Video Enhance",
+    "inputs": {
+      "interpolation_model": {
+        "name": "interpolation_model"
+      },
+      "upscaler_model": {
+        "name": "upscaler_model"
+      },
+      "upscaler_model_sharpness": {
+        "name": "Schärfe"
+      },
+      "upscaler_model_upscaler_resolution": {
+        "name": "Upscaler-Auflösung"
+      },
+      "video": {
+        "name": "Video"
+      }
+    },
+    "outputs": {
+      "0": {
+        "tooltip": null
+      }
+    }
+  },
+  "TopazVideoHyperion": {
+    "description": "Konvertiert SDR-Video mit Topaz Hyperion in HDR oder 8-Bit-Video in 10-Bit. Auflösung und Bildrate bleiben gleich.",
+    "display_name": "Topaz Hyperion Video-HDR & Bittiefe",
+    "inputs": {
+      "model": {
+        "name": "Modell",
+        "tooltip": "HDR: Konvertiert SDR-Video in 10-Bit-HDR (PQ, BT.2020). Bittiefe: Konvertiert 8-Bit-Video in 10-Bit und behält SDR bei."
+      },
+      "video": {
+        "name": "Video",
+        "tooltip": "Bis zu 9000 Frames."
       }
     },
     "outputs": {
